@@ -1,4 +1,4 @@
-﻿namespace BlackJack
+﻿namespace BlackJack.BlackJackGame
 {
     public class Joueur
     {
