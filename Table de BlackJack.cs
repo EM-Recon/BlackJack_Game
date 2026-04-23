@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace BlackJack
 {
-    public partial class Form2 : Form
+    public partial class TableDeBlackJack : Form
     {
-        public Form2()
+        public TableDeBlackJack()
         {
             InitializeComponent();
         }
-    }
-}
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+       }
+   }
