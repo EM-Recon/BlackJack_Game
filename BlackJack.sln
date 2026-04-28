@@ -5,9 +5,9 @@ VisualStudioVersion = 17.14.36203.30
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackJack", "BlackJack.csproj", "{EC614E77-6136-4465-92AD-9F356D5BEA5C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackJackControl", "..\BlackJackControl\BlackJackControl.csproj", "{61F974EA-AA5F-42F8-B062-47215B0887F1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackJackControl", "BlackJackControl\BlackJackControl.csproj", "{67C3429C-0CAC-BF8D-5D6C-6970B7EED3BD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackJackGame", "..\BlackJackGame\BlackJackGame.csproj", "{FE89748C-C121-47E3-AF26-CA6A6F0AE7DE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlackJackGame", "BlackJackGame\BlackJackGame.csproj", "{44C1940C-9CA1-BFA4-9C1E-1B35EC59068D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,14 +19,14 @@ Global
 		{EC614E77-6136-4465-92AD-9F356D5BEA5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC614E77-6136-4465-92AD-9F356D5BEA5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC614E77-6136-4465-92AD-9F356D5BEA5C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{61F974EA-AA5F-42F8-B062-47215B0887F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{61F974EA-AA5F-42F8-B062-47215B0887F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{61F974EA-AA5F-42F8-B062-47215B0887F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{61F974EA-AA5F-42F8-B062-47215B0887F1}.Release|Any CPU.Build.0 = Release|Any CPU
-		{FE89748C-C121-47E3-AF26-CA6A6F0AE7DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{FE89748C-C121-47E3-AF26-CA6A6F0AE7DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{FE89748C-C121-47E3-AF26-CA6A6F0AE7DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{FE89748C-C121-47E3-AF26-CA6A6F0AE7DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67C3429C-0CAC-BF8D-5D6C-6970B7EED3BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67C3429C-0CAC-BF8D-5D6C-6970B7EED3BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67C3429C-0CAC-BF8D-5D6C-6970B7EED3BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67C3429C-0CAC-BF8D-5D6C-6970B7EED3BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44C1940C-9CA1-BFA4-9C1E-1B35EC59068D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44C1940C-9CA1-BFA4-9C1E-1B35EC59068D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44C1940C-9CA1-BFA4-9C1E-1B35EC59068D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44C1940C-9CA1-BFA4-9C1E-1B35EC59068D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
