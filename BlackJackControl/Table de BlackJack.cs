@@ -41,7 +41,6 @@ namespace BlackJack
 
         private void carteControl1_Load(object sender, EventArgs e)
         {
-          
 
         }
 
