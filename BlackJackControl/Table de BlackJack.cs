@@ -46,10 +46,20 @@ namespace BlackJack
 
         private void carteControl1_Load_1(object sender, EventArgs e)
         {
-           
+
         }
 
         private void carteControl1_Load_2(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click_2(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
         {
 
         }

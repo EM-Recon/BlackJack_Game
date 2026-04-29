@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             Exit = new Button();
-            ButtonCarte = new Button();
+            ButtonHit = new Button();
             Carte1 = new BlackJackControl.CarteControl();
             Carte2 = new BlackJackControl.CarteControl();
             CarteCroupier1 = new BlackJackControl.CarteControl();
@@ -42,6 +42,10 @@
             Carte4 = new BlackJackControl.CarteControl();
             Carte5 = new BlackJackControl.CarteControl();
             Carte6 = new BlackJackControl.CarteControl();
+            ButtonSplit = new Button();
+            ButtonStand = new Button();
+            ButtonDouble = new Button();
+            ButtonSurrender = new Button();
             SuspendLayout();
             // 
             // Exit
@@ -54,15 +58,15 @@
             Exit.UseVisualStyleBackColor = true;
             Exit.Click += button1_Click;
             // 
-            // ButtonCarte
+            // ButtonHit
             // 
-            ButtonCarte.Location = new Point(270, 368);
-            ButtonCarte.Name = "ButtonCarte";
-            ButtonCarte.Size = new Size(168, 23);
-            ButtonCarte.TabIndex = 2;
-            ButtonCarte.Text = "Tirer une carte";
-            ButtonCarte.UseVisualStyleBackColor = true;
-            ButtonCarte.Click += button1_Click_1;
+            ButtonHit.Location = new Point(136, 370);
+            ButtonHit.Name = "ButtonHit";
+            ButtonHit.Size = new Size(79, 23);
+            ButtonHit.TabIndex = 2;
+            ButtonHit.Text = "Hit";
+            ButtonHit.UseVisualStyleBackColor = true;
+            ButtonHit.Click += button1_Click_1;
             // 
             // Carte1
             // 
@@ -161,11 +165,53 @@
             Carte6.Size = new Size(79, 123);
             Carte6.TabIndex = 14;
             // 
+            // ButtonSplit
+            // 
+            ButtonSplit.Location = new Point(382, 370);
+            ButtonSplit.Name = "ButtonSplit";
+            ButtonSplit.Size = new Size(79, 23);
+            ButtonSplit.TabIndex = 15;
+            ButtonSplit.Text = "Split";
+            ButtonSplit.UseVisualStyleBackColor = true;
+            ButtonSplit.Click += button1_Click_2;
+            // 
+            // ButtonStand
+            // 
+            ButtonStand.Location = new Point(221, 370);
+            ButtonStand.Name = "ButtonStand";
+            ButtonStand.Size = new Size(79, 23);
+            ButtonStand.TabIndex = 16;
+            ButtonStand.Text = "Stand";
+            ButtonStand.UseVisualStyleBackColor = true;
+            ButtonStand.Click += button2_Click;
+            // 
+            // ButtonDouble
+            // 
+            ButtonDouble.Location = new Point(468, 370);
+            ButtonDouble.Name = "ButtonDouble";
+            ButtonDouble.Size = new Size(78, 23);
+            ButtonDouble.TabIndex = 17;
+            ButtonDouble.Text = "Double";
+            ButtonDouble.UseVisualStyleBackColor = true;
+            // 
+            // ButtonSurrender
+            // 
+            ButtonSurrender.Location = new Point(556, 370);
+            ButtonSurrender.Name = "ButtonSurrender";
+            ButtonSurrender.Size = new Size(75, 23);
+            ButtonSurrender.TabIndex = 18;
+            ButtonSurrender.Text = "Surrender";
+            ButtonSurrender.UseVisualStyleBackColor = true;
+            // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(ButtonSurrender);
+            Controls.Add(ButtonDouble);
+            Controls.Add(ButtonStand);
+            Controls.Add(ButtonSplit);
             Controls.Add(Carte6);
             Controls.Add(Carte5);
             Controls.Add(Carte4);
@@ -178,7 +224,7 @@
             Controls.Add(CarteCroupier1);
             Controls.Add(Carte2);
             Controls.Add(Carte1);
-            Controls.Add(ButtonCarte);
+            Controls.Add(ButtonHit);
             Controls.Add(Exit);
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
@@ -188,7 +234,7 @@
         #endregion
 
         private Button Exit;
-        private Button ButtonCarte;
+        private Button ButtonHit;
         private BlackJackControl.CarteControl Carte1;
         private BlackJackControl.CarteControl Carte2;
         private BlackJackControl.CarteControl CarteCroupier1;
@@ -201,5 +247,9 @@
         private BlackJackControl.CarteControl Carte4;
         private BlackJackControl.CarteControl Carte5;
         private BlackJackControl.CarteControl Carte6;
+        private Button ButtonSplit;
+        private Button ButtonStand;
+        private Button ButtonDouble;
+        private Button ButtonSurrender;
     }
 }
