@@ -10,7 +10,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace BlackJack
+namespace BlackJackControl
 {
     public partial class CarteControl : UserControl
     {
@@ -26,8 +26,13 @@ namespace BlackJack
             Carte = null;
         }
 
-        public new void OnPaint( PaintEventArgs e )
+        public new void OnPaint(PaintEventArgs e)
         {
+
+
+
+
+
         }
 
         public new Size Size
@@ -39,7 +44,7 @@ namespace BlackJack
                 return s;
             }
 
-            set 
+            set
             {
                 var s = new Size(GestionnaireImages.Instance.CardWidth, GestionnaireImages.Instance.CardHeight);
                 base.Size = s;
@@ -58,7 +63,7 @@ namespace BlackJack
             {
                 _Card = value;
                 _back = GestionnaireImages.Instance.BackFace;
-                _face = GestionnaireImages.Instance.GetFace( _Card );
+                _face = GestionnaireImages.Instance.GetFace(_Card);
                 ShowBack();
             }
         }
@@ -71,9 +76,9 @@ namespace BlackJack
 
         public void ShowFace()
         {
-            if (_face != null)  
+            if (_face != null)
                 this.pictureBoxCard.Image = _face;
         }
-
+        
     }
 }

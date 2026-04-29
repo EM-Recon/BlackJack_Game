@@ -7,7 +7,7 @@ namespace BlackJack.BlackJackGame
         public int Taille => lesCartes.Count;
 
         // Sabot de Blackjack : 6 jeux de 52 cartes
-        public PaquetDeCarte()
+        public PaquetDeCarte(int v)
         {
             lesCartes = new List<Carte>();
             RemplirSabot(6);

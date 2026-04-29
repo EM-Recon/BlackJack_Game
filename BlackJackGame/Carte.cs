@@ -68,6 +68,9 @@ namespace BlackJack.BlackJackGame
             return nomDeLaCarte;
         }
 
-
+        public void ShowFace()
+        {
+            throw new NotImplementedException();
+        }
     }
 }

@@ -11,9 +11,13 @@ namespace BlackJack
 
         private void button1_Click(object sender, EventArgs e)
         {
-            TableDeBlackJack = new TableDeBlackJack();
-            TableDeBlackJack.Show();
             this.Hide();
+
+            TableDeBlackJack = new TableDeBlackJack();
+            TableDeBlackJack.ShowDialog();
+
+            this.Show();
+
 
         }
 
