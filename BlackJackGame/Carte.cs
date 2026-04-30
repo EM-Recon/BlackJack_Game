@@ -14,7 +14,7 @@ namespace BlackJack.BlackJackGame
 
         public Carte(int v, Couleur c)
         {
-            if (v >= 2 && v <= 14)
+            if (v >= 1 && v <= 14)
             {
                 valeur = v;
                 couleur = c;
@@ -32,7 +32,7 @@ namespace BlackJack.BlackJackGame
             get
             {
                 string nomDeLaCarte = "";
-                if (valeur >= 2 && valeur <= 10)
+                if (valeur >= 1 && valeur <= 10)
                 {
                     nomDeLaCarte = Convert.ToString(valeur);
                 }

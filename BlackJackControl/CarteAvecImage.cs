@@ -12,21 +12,22 @@ namespace BlackJackControl
 {
     public class CarteAvecImage : Carte
     {
-        /// <summary>
-        /// Position dans la suite de carte de 1 à Roi
-        /// 1 - As
-        /// ...
-        /// </summary>
         public int Position { get; private set; }
 
         public Bitmap Face { get; private set; }
-        public Bitmap Back {  get; private set; }
+        public Bitmap Back { get; private set; }
 
-        public CarteAvecImage( int posInSet, Couleur s, int val) : base(val, s)
+        public CarteAvecImage(int posInSet, Couleur s, int val) : base(val, s)
         {
-            Position = posInSet;
+            // Correction : si la valeur est 14 (As), la position doit être 1
+            if (posInSet == 14)
+                Position = 1;
+            else
+                Position = posInSet;
+
             Back = GestionnaireImages.Instance.BackFace;
             Face = GestionnaireImages.Instance.GetFace(this);
         }
     }
+
 }
