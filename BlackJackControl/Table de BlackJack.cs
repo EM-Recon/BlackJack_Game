@@ -36,6 +36,10 @@ namespace BlackJack
             // Premier clic → tirer 2 cartes
             if (nbCartesTirees == 0)
             {
+                ButtonStand.Enabled = true;
+                ButtonStand.BackColor = Color.White;
+                ButtonStand.FlatStyle = FlatStyle.Standard;
+
                 Carte1.Carte = TirerCarteAleatoire();
                 Carte1.ShowFace();
 
