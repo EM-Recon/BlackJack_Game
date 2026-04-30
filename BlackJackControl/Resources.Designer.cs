@@ -10,8 +10,9 @@
 
 namespace BlackJackControl {
     using System;
-    
-    
+    using System.Drawing;
+
+
     /// <summary>
     ///   A strongly-typed resource class, for looking up localized strings, etc.
     /// </summary>
@@ -23,7 +24,10 @@ namespace BlackJackControl {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     internal class Resources {
-        
+        internal static Image jeton_10_euros;
+        internal static Image jeton_25_euros;
+        internal static Image jeton_1_euro;
+        internal static Image jeton_5_euros;
         private static global::System.Resources.ResourceManager resourceMan;
         
         private static global::System.Globalization.CultureInfo resourceCulture;

@@ -15,7 +15,6 @@ namespace BlackJack
     public partial class TableDeBlackJack : Form
     {
         private PaquetDeCarte paquet;
-        private int x;
         public TableDeBlackJack()
         {
             InitializeComponent();
