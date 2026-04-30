@@ -182,5 +182,20 @@ namespace BlackJack
         {
 
         }
+
+        private void button_jeton_1_Click(object sender, EventArgs e)
+        {
+            if (monArgent >= 1){
+                maMise = maMise + 1;
+                monArgent = monArgent - 1;
+                Mise.Text = maMise.ToString();
+                soldes.Text = monArgent.ToString();
+
+            }
+            else
+            {
+                 MessageBox.Show("Vous n'avez plus d'argent pour miser !");
+            }
+        }
     }
 }
