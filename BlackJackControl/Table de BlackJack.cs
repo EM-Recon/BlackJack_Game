@@ -54,7 +54,9 @@ namespace BlackJack
 
             if (nbCartesTirees == 2)
             {
+                Carte3.Show();
                 Carte3.Carte = TirerCarteAleatoire();
+                Thread.Sleep(500);
                 Carte3.ShowFace();
                 nbCartesTirees++;
                 return;
@@ -62,7 +64,9 @@ namespace BlackJack
 
             if (nbCartesTirees == 3)
             {
+                Carte4.Show();
                 Carte4.Carte = TirerCarteAleatoire();
+                Thread.Sleep(500);
                 Carte4.ShowFace();
                 nbCartesTirees++;
                 return;
@@ -70,7 +74,9 @@ namespace BlackJack
 
             if (nbCartesTirees == 4)
             {
+                Carte5.Show();
                 Carte5.Carte = TirerCarteAleatoire();
+                Thread.Sleep(500);
                 Carte5.ShowFace();
                 nbCartesTirees++;
                 return;
@@ -78,7 +84,9 @@ namespace BlackJack
 
             if (nbCartesTirees == 5)
             {
+                Carte6.Show();
                 Carte6.Carte = TirerCarteAleatoire();
+                Thread.Sleep(500);
                 Carte6.ShowFace();
                 nbCartesTirees++;
                 return;
@@ -156,22 +164,22 @@ namespace BlackJack
 
         private void Carte3_Load(object sender, EventArgs e)
         {
-
+            Carte3.Hide();
         }
 
         private void Carte4_Load(object sender, EventArgs e)
         {
-
+            Carte4.Hide();
         }
 
         private void Carte5_Load(object sender, EventArgs e)
         {
-
+            Carte5.Hide();
         }
 
         private void Carte6_Load(object sender, EventArgs e)
         {
-
+            Carte6.Hide();
         }
 
         private void Mise_TextChanged(object sender, EventArgs e)
