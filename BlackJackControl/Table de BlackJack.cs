@@ -111,11 +111,34 @@ namespace BlackJack
 
         private void button1_Click_2(object sender, EventArgs e)
         {
-
+            
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
+
+            Cursor.Current = Cursors.Hand;
+
+            // HIT
+            ButtonHit.Enabled = false;
+            ButtonHit.BackColor = Color.Transparent;
+            ButtonHit.FlatStyle = FlatStyle.Flat;
+
+            // SPLIT
+            ButtonSplit.Enabled = false;
+            ButtonSplit.BackColor = Color.Transparent;
+            ButtonSplit.FlatStyle = FlatStyle.Flat;
+
+            // DOUBLE
+            ButtonDouble.Enabled = false;
+            ButtonDouble.BackColor = Color.Transparent;
+            ButtonDouble.FlatStyle = FlatStyle.Flat;
+
+            // SURRENDER
+
+            ButtonSurrender.Enabled = false;
+            ButtonSurrender.BackColor = Color.Transparent;
+            ButtonSurrender.FlatStyle = FlatStyle.Flat;
 
         }
 
