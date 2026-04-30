@@ -17,9 +17,9 @@ public partial class CarteControl : UserControl
         // 
         // pictureBoxCard
         // 
-        pictureBoxCard.Location = new Point(3, 3);
+        pictureBoxCard.Location = new Point(0, 0);
         pictureBoxCard.Name = "pictureBoxCard";
-        pictureBoxCard.Size = new Size(202, 201);
+        pictureBoxCard.Size = new Size(187, 245);
         pictureBoxCard.TabIndex = 0;
         pictureBoxCard.TabStop = false;
         // 
@@ -27,7 +27,7 @@ public partial class CarteControl : UserControl
         // 
         Controls.Add(pictureBoxCard);
         Name = "CarteControl";
-        Size = new Size(205, 204);
+        Size = new Size(212, 274);
         ((ISupportInitialize)pictureBoxCard).EndInit();
         ResumeLayout(false);
 
