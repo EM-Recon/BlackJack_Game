@@ -227,6 +227,7 @@
             ButtonSurrender.TabIndex = 18;
             ButtonSurrender.Text = "Surrender";
             ButtonSurrender.UseVisualStyleBackColor = true;
+            ButtonSurrender.Click += ButtonSurrender_Click;
             // 
             // Jeton_1
             // 

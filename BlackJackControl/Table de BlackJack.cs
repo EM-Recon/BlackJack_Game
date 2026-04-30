@@ -182,5 +182,10 @@ namespace BlackJack
         {
 
         }
+
+        private void ButtonSurrender_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
