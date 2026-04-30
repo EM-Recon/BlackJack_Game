@@ -113,7 +113,7 @@ namespace BlackJack
 
         private void button1_Click_2(object sender, EventArgs e)
         {
-            
+
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -156,7 +156,7 @@ namespace BlackJack
 
         private void Carte3_Load(object sender, EventArgs e)
         {
-            
+
         }
 
         private void Carte4_Load(object sender, EventArgs e)
@@ -170,6 +170,11 @@ namespace BlackJack
         }
 
         private void Carte6_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Mise_TextChanged(object sender, EventArgs e)
         {
 
         }

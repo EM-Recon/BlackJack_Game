@@ -67,7 +67,7 @@
             // 
             // Exit
             // 
-            Exit.Location = new Point(1397, 726);
+            Exit.Location = new Point(792, 708);
             Exit.Name = "Exit";
             Exit.Size = new Size(75, 23);
             Exit.TabIndex = 0;
@@ -199,12 +199,15 @@
             // 
             // ButtonStand
             // 
+            ButtonStand.BackColor = Color.Transparent;
+            ButtonStand.Enabled = false;
+            ButtonStand.FlatStyle = FlatStyle.Flat;
             ButtonStand.Location = new Point(214, 708);
             ButtonStand.Name = "ButtonStand";
             ButtonStand.Size = new Size(79, 23);
             ButtonStand.TabIndex = 16;
             ButtonStand.Text = "Stand";
-            ButtonStand.UseVisualStyleBackColor = true;
+            ButtonStand.UseVisualStyleBackColor = false;
             ButtonStand.Click += button2_Click;
             // 
             // ButtonDouble
@@ -229,7 +232,7 @@
             // 
             Jeton_1.BackColor = Color.Green;
             Jeton_1.Image = BlackJackControl.Resources.jeton_1_euro;
-            Jeton_1.Location = new Point(65, 370);
+            Jeton_1.Location = new Point(65, 419);
             Jeton_1.Name = "Jeton_1";
             Jeton_1.Size = new Size(47, 48);
             Jeton_1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -241,7 +244,7 @@
             // 
             Jeton_5.BackColor = Color.Green;
             Jeton_5.Image = BlackJackControl.Resources.jeton_5_euros;
-            Jeton_5.Location = new Point(65, 319);
+            Jeton_5.Location = new Point(65, 368);
             Jeton_5.Name = "Jeton_5";
             Jeton_5.Size = new Size(47, 45);
             Jeton_5.SizeMode = PictureBoxSizeMode.Zoom;
@@ -251,7 +254,7 @@
             // Jeton_10
             // 
             Jeton_10.Image = BlackJackControl.Resources.jeton_10_euros;
-            Jeton_10.Location = new Point(65, 267);
+            Jeton_10.Location = new Point(65, 316);
             Jeton_10.Name = "Jeton_10";
             Jeton_10.Size = new Size(47, 46);
             Jeton_10.SizeMode = PictureBoxSizeMode.Zoom;
@@ -261,64 +264,12 @@
             // Jeton_25
             // 
             Jeton_25.Image = BlackJackControl.Resources.jeton_25_euros;
-            Jeton_25.Location = new Point(65, 213);
+            Jeton_25.Location = new Point(65, 262);
             Jeton_25.Name = "Jeton_25";
             Jeton_25.Size = new Size(47, 48);
             Jeton_25.SizeMode = PictureBoxSizeMode.Zoom;
             Jeton_25.TabIndex = 22;
             Jeton_25.TabStop = false;
-            // 
-            // button_jeton_1
-            // 
-            button_jeton_1.Location = new Point(12, 370);
-            button_jeton_1.Name = "button_jeton_1";
-            button_jeton_1.Size = new Size(47, 48);
-            button_jeton_1.TabIndex = 23;
-            button_jeton_1.Text = "button1";
-            button_jeton_1.UseVisualStyleBackColor = true;
-            // 
-            // button_jeton_5
-            // 
-            button_jeton_5.Location = new Point(12, 319);
-            button_jeton_5.Name = "button_jeton_5";
-            button_jeton_5.Size = new Size(47, 45);
-            button_jeton_5.TabIndex = 24;
-            button_jeton_5.Text = "button1";
-            button_jeton_5.UseVisualStyleBackColor = true;
-            // 
-            // button_jeton_10
-            // 
-            button_jeton_10.Location = new Point(12, 267);
-            button_jeton_10.Name = "button_jeton_10";
-            button_jeton_10.Size = new Size(47, 46);
-            button_jeton_10.TabIndex = 25;
-            button_jeton_10.Text = "button1";
-            button_jeton_10.UseVisualStyleBackColor = true;
-            // 
-            // button_jeton_25
-            // 
-            button_jeton_25.Location = new Point(13, 213);
-            button_jeton_25.Name = "button_jeton_25";
-            button_jeton_25.Size = new Size(46, 48);
-            button_jeton_25.TabIndex = 26;
-            button_jeton_25.Text = "button1";
-            button_jeton_25.UseVisualStyleBackColor = true;
-            // 
-            // soldes
-            // 
-            soldes.Location = new Point(741, 319);
-            soldes.Name = "soldes";
-            soldes.Size = new Size(78, 23);
-            soldes.TabIndex = 27;
-            soldes.Text = "Soldes";
-            // 
-            // Mise
-            // 
-            Mise.Location = new Point(741, 280);
-            Mise.Name = "Mise";
-            Mise.Size = new Size(78, 23);
-            Mise.TabIndex = 28;
-            Mise.Text = "Mise";
             // 
             // carteControl1
             // 
@@ -344,18 +295,70 @@
             carteControl3.Size = new Size(79, 123);
             carteControl3.TabIndex = 25;
             // 
+            // button_jeton_1
+            // 
+            button_jeton_1.Location = new Point(12, 419);
+            button_jeton_1.Name = "button_jeton_1";
+            button_jeton_1.Size = new Size(47, 48);
+            button_jeton_1.TabIndex = 23;
+            button_jeton_1.Text = "button1";
+            button_jeton_1.UseVisualStyleBackColor = true;
+            // 
+            // button_jeton_5
+            // 
+            button_jeton_5.Location = new Point(12, 368);
+            button_jeton_5.Name = "button_jeton_5";
+            button_jeton_5.Size = new Size(47, 45);
+            button_jeton_5.TabIndex = 24;
+            button_jeton_5.Text = "button1";
+            button_jeton_5.UseVisualStyleBackColor = true;
+            // 
+            // button_jeton_10
+            // 
+            button_jeton_10.Location = new Point(13, 316);
+            button_jeton_10.Name = "button_jeton_10";
+            button_jeton_10.Size = new Size(47, 46);
+            button_jeton_10.TabIndex = 25;
+            button_jeton_10.Text = "button1";
+            button_jeton_10.UseVisualStyleBackColor = true;
+            // 
+            // button_jeton_25
+            // 
+            button_jeton_25.Location = new Point(12, 262);
+            button_jeton_25.Name = "button_jeton_25";
+            button_jeton_25.Size = new Size(46, 48);
+            button_jeton_25.TabIndex = 26;
+            button_jeton_25.Text = "button1";
+            button_jeton_25.UseVisualStyleBackColor = true;
+            // 
+            // soldes
+            // 
+            soldes.Location = new Point(789, 370);
+            soldes.Name = "soldes";
+            soldes.Size = new Size(78, 23);
+            soldes.TabIndex = 27;
+            soldes.Text = "Soldes";
+            // 
+            // Mise
+            // 
+            Mise.Location = new Point(789, 331);
+            Mise.Name = "Mise";
+            Mise.Size = new Size(78, 23);
+            Mise.TabIndex = 28;
+            Mise.Text = "Mise";
+            Mise.TextChanged += Mise_TextChanged;
+            // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Green;
-            ClientSize = new Size(831, 458);
+            ClientSize = new Size(894, 761);
             Controls.Add(Mise);
             Controls.Add(soldes);
             Controls.Add(button_jeton_25);
             Controls.Add(button_jeton_10);
             Controls.Add(button_jeton_5);
-            ClientSize = new Size(1484, 761);
             Controls.Add(carteControl3);
             Controls.Add(carteControl2);
             Controls.Add(carteControl1);
