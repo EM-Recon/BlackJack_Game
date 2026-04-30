@@ -45,12 +45,14 @@ namespace BlackJack
             }
 
             // Clics suivants → tirer 1 carte à la fois
+            
+
             if (nbCartesTirees == 2)
             {
-                Carte3.Carte = TirerCarteAleatoire();
-                Carte3.ShowFace();
-                nbCartesTirees++;
-                return;
+               Carte3.Carte = TirerCarteAleatoire();
+               Carte3.ShowFace();
+               nbCartesTirees++;
+               return;
             }
 
             if (nbCartesTirees == 3)
