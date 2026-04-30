@@ -191,9 +191,62 @@ namespace BlackJack
 
         }
 
+        private void ResetToInitialState()
+        {
+            nbCartesTirees = 0;
+
+            // Réinitialiser le paquet
+            paquet = new PaquetDeCarte(52);
+
+            // Remettre toutes les cartes à null
+            Carte1.Carte = null;
+            Carte2.Carte = null;
+            Carte3.Carte = null;
+            Carte4.Carte = null;
+            Carte5.Carte = null;
+            Carte6.Carte = null;
+            CarteCroupier1.Carte = null;
+
+            // État initial : Carte1 et Carte2 visibles face cachée
+            Carte1.Show();
+            Carte1.ShowBack();
+
+            Carte2.Show();
+            Carte2.ShowBack();
+
+            // Les autres cartes cachées comme au démarrage
+            Carte3.Hide();
+            Carte4.Hide();
+            Carte5.Hide();
+            Carte6.Hide();
+            CarteCroupier1.Hide();
+
+            // Boutons comme au début
+            ButtonHit.Enabled = true;
+            ButtonHit.BackColor = Color.White;
+            ButtonHit.FlatStyle = FlatStyle.Standard;
+
+            ButtonStand.Enabled = false;
+            ButtonStand.BackColor = Color.Transparent;
+            ButtonStand.FlatStyle = FlatStyle.Flat;
+
+            ButtonSplit.Enabled = true;
+            ButtonSplit.BackColor = Color.White;
+            ButtonSplit.FlatStyle = FlatStyle.Standard;
+
+            ButtonDouble.Enabled = true;
+            ButtonDouble.BackColor = Color.White;
+            ButtonDouble.FlatStyle = FlatStyle.Standard;
+
+            ButtonSurrender.Enabled = true;
+            ButtonSurrender.BackColor = Color.White;
+            ButtonSurrender.FlatStyle = FlatStyle.Standard;
+        }
+
+
         private void ButtonSurrender_Click(object sender, EventArgs e)
         {
-
+           ResetToInitialState();
         }
     }
 }
