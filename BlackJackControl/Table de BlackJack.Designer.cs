@@ -46,19 +46,19 @@
             ButtonStand = new Button();
             ButtonDouble = new Button();
             ButtonSurrender = new Button();
-            pictureBox1 = new PictureBox();
-            pictureBox2 = new PictureBox();
-            pictureBox3 = new PictureBox();
-            pictureBox4 = new PictureBox();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            Jeton_1 = new PictureBox();
+            Jeton_5 = new PictureBox();
+            Jeton_10 = new PictureBox();
+            Jeton_25 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)Jeton_1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_5).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_10).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_25).BeginInit();
             SuspendLayout();
             // 
             // Exit
             // 
-            Exit.Location = new Point(713, 415);
+            Exit.Location = new Point(744, 423);
             Exit.Name = "Exit";
             Exit.Size = new Size(75, 23);
             Exit.TabIndex = 0;
@@ -211,59 +211,59 @@
             ButtonSurrender.Text = "Surrender";
             ButtonSurrender.UseVisualStyleBackColor = true;
             // 
-            // pictureBox1
+            // Jeton_1
             // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.Image = BlackJackControl.Resources.jeton_1_euro;
-            pictureBox1.Location = new Point(23, 370);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(47, 48);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 19;
-            pictureBox1.TabStop = false;
-            pictureBox1.Click += pictureBox1_Click;
+            Jeton_1.BackColor = Color.Firebrick;
+            Jeton_1.Image = BlackJackControl.Resources.jeton_1_euro;
+            Jeton_1.Location = new Point(23, 370);
+            Jeton_1.Name = "Jeton_1";
+            Jeton_1.Size = new Size(47, 48);
+            Jeton_1.SizeMode = PictureBoxSizeMode.Zoom;
+            Jeton_1.TabIndex = 19;
+            Jeton_1.TabStop = false;
+            Jeton_1.Click += pictureBox1_Click;
             // 
-            // pictureBox2
+            // Jeton_5
             // 
-            pictureBox2.BackColor = Color.Transparent;
-            pictureBox2.Image = BlackJackControl.Resources.jeton_5_euros;
-            pictureBox2.Location = new Point(23, 319);
-            pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(47, 45);
-            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox2.TabIndex = 20;
-            pictureBox2.TabStop = false;
+            Jeton_5.BackColor = Color.Green;
+            Jeton_5.Image = BlackJackControl.Resources.jeton_5_euros;
+            Jeton_5.Location = new Point(23, 319);
+            Jeton_5.Name = "Jeton_5";
+            Jeton_5.Size = new Size(47, 45);
+            Jeton_5.SizeMode = PictureBoxSizeMode.Zoom;
+            Jeton_5.TabIndex = 20;
+            Jeton_5.TabStop = false;
             // 
-            // pictureBox3
+            // Jeton_10
             // 
-            pictureBox3.Image = BlackJackControl.Resources.jeton_10_euros;
-            pictureBox3.Location = new Point(23, 267);
-            pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(47, 46);
-            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox3.TabIndex = 21;
-            pictureBox3.TabStop = false;
+            Jeton_10.Image = BlackJackControl.Resources.jeton_10_euros;
+            Jeton_10.Location = new Point(23, 267);
+            Jeton_10.Name = "Jeton_10";
+            Jeton_10.Size = new Size(47, 46);
+            Jeton_10.SizeMode = PictureBoxSizeMode.Zoom;
+            Jeton_10.TabIndex = 21;
+            Jeton_10.TabStop = false;
             // 
-            // pictureBox4
+            // Jeton_25
             // 
-            pictureBox4.Image = BlackJackControl.Resources.jeton_25_euros;
-            pictureBox4.Location = new Point(23, 213);
-            pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(47, 48);
-            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox4.TabIndex = 22;
-            pictureBox4.TabStop = false;
+            Jeton_25.Image = BlackJackControl.Resources.jeton_25_euros;
+            Jeton_25.Location = new Point(23, 213);
+            Jeton_25.Name = "Jeton_25";
+            Jeton_25.Size = new Size(47, 48);
+            Jeton_25.SizeMode = PictureBoxSizeMode.Zoom;
+            Jeton_25.TabIndex = 22;
+            Jeton_25.TabStop = false;
             // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Green;
-            ClientSize = new Size(800, 450);
-            Controls.Add(pictureBox4);
-            Controls.Add(pictureBox3);
-            Controls.Add(pictureBox2);
-            Controls.Add(pictureBox1);
+            ClientSize = new Size(831, 458);
+            Controls.Add(Jeton_5);
+            Controls.Add(Jeton_1);
+            Controls.Add(Jeton_25);
+            Controls.Add(Jeton_10);
             Controls.Add(ButtonSurrender);
             Controls.Add(ButtonDouble);
             Controls.Add(ButtonStand);
@@ -284,10 +284,10 @@
             Controls.Add(Exit);
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_5).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_10).EndInit();
+            ((System.ComponentModel.ISupportInitialize)Jeton_25).EndInit();
             ResumeLayout(false);
         }
 
@@ -311,9 +311,9 @@
         private Button ButtonStand;
         private Button ButtonDouble;
         private Button ButtonSurrender;
-        private PictureBox pictureBox1;
-        private PictureBox pictureBox2;
-        private PictureBox pictureBox3;
-        private PictureBox pictureBox4;
+        private PictureBox Jeton_1;
+        private PictureBox Jeton_5;
+        private PictureBox Jeton_10;
+        private PictureBox Jeton_25;
     }
 }
