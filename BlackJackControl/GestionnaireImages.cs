@@ -59,7 +59,7 @@ namespace BlackJackControl
         private GestionnaireImages()
         {
             // Asset
-            _source = BlackJackControl.Resources.Cards;
+            _source = BlackJackControl.Resources.cards;
             _cardsPerRow = 13;
             _rowCount = 5;
             _cardCount = _cardsPerRow * _rowCount;
