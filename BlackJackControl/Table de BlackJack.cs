@@ -40,6 +40,9 @@ namespace BlackJack
                 Carte2.Carte = TirerCarteAleatoire();
                 Carte2.ShowFace();
 
+                CarteCroupier1.Carte = TirerCarteAleatoire();
+                CarteCroupier1.ShowFace();
+
                 nbCartesTirees = 2;
                 return;
             }
@@ -78,8 +81,6 @@ namespace BlackJack
                 nbCartesTirees++;
                 return;
             }
-           
-            
         }
 
 
