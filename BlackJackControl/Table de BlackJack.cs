@@ -26,16 +26,69 @@ namespace BlackJack
             this.Close();
         }
 
+        private Random rnd = new Random();
+        int nbCartesTirees = 0;
+
         private void button1_Click_1(object sender, EventArgs e)
         {
-            CarteAvecImage uneCarte = new CarteAvecImage(5, Couleur.Pique, 5);
-            Carte1.Carte = uneCarte;
-            Carte1.ShowFace();
+            // Premier clic → tirer 2 cartes
+            if (nbCartesTirees == 0)
+            {
+                Carte1.Carte = TirerCarteAleatoire();
+                Carte1.ShowFace();
 
-            CarteAvecImage uneCarte2 = new CarteAvecImage(11, Couleur.Coeur, 11);
-            Carte2.Carte = uneCarte2;
-            Carte2.ShowFace();
+                Carte2.Carte = TirerCarteAleatoire();
+                Carte2.ShowFace();
+
+                nbCartesTirees = 2;
+                return;
+            }
+
+            // Clics suivants → tirer 1 carte à la fois
+            if (nbCartesTirees == 2)
+            {
+                Carte3.Carte = TirerCarteAleatoire();
+                Carte3.ShowFace();
+                nbCartesTirees++;
+                return;
+            }
+
+            if (nbCartesTirees == 3)
+            {
+                Carte4.Carte = TirerCarteAleatoire();
+                Carte4.ShowFace();
+                nbCartesTirees++;
+                return;
+            }
+
+            if (nbCartesTirees == 4)
+            {
+                Carte5.Carte = TirerCarteAleatoire();
+                Carte5.ShowFace();
+                nbCartesTirees++;
+                return;
+            }
+
+            if (nbCartesTirees == 5)
+            {
+                Carte6.Carte = TirerCarteAleatoire();
+                Carte6.ShowFace();
+                nbCartesTirees++;
+                return;
+            }
+           
+            
         }
+
+
+        private CarteAvecImage TirerCarteAleatoire()
+        {
+            int valeur = rnd.Next(1, 14); // 1 à 13
+            Couleur couleur = (Couleur)rnd.Next(0, 4);
+
+            return new CarteAvecImage(valeur, couleur, valeur);
+        }
+
 
 
         private void carteControl1_Load(object sender, EventArgs e)
