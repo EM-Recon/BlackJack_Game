@@ -14,6 +14,7 @@ namespace BlackJack
 {
     public partial class TableDeBlackJack : Form
     {
+        Joueur joueur1 = new Joueur("Player1");
         int monArgent = 500;
         int maMise = 0;
         private PaquetDeCarte paquet;
@@ -33,6 +34,15 @@ namespace BlackJack
 
         private void button1_Click_1(object sender, EventArgs e)
         {
+            textBox1.Visible = true;
+            textBox1.Enabled.ToString();
+            textBox1.Font = new Font(textBox1.Font.FontFamily, 30, FontStyle.Bold);
+            textBox1.TextAlign = HorizontalAlignment.Center;
+            
+            // Taille de la zone
+            textBox1.Size = new Size(60, 60);
+            // Clics suivants → tirer 1 carte à la fois
+
             // Premier clic → tirer 2 cartes
             if (nbCartesTirees == 0)
             {
@@ -41,19 +51,24 @@ namespace BlackJack
                 ButtonStand.FlatStyle = FlatStyle.Standard;
 
                 Carte1.Carte = TirerCarteAleatoire();
+                joueur1.AjouterCarte(Carte1.Carte);
+                CarteCroupier1.Carte = TirerCarteAleatoire();
+                Carte2.Carte = TirerCarteAleatoire();
+                joueur1.AjouterCarte(Carte2.Carte);
+
+                Carte2.ShowFace();
+                CarteCroupier1.ShowFace();
                 Carte1.ShowFace();
 
-                Carte2.Carte = TirerCarteAleatoire();
-                Carte2.ShowFace();
-
-                CarteCroupier1.Carte = TirerCarteAleatoire();
-                CarteCroupier1.ShowFace();
-
                 nbCartesTirees = 2;
+                textBox1.Text = joueur1.Score.ToString();
                 return;
             }
+            
 
-            // Clics suivants → tirer 1 carte à la fois
+
+
+
 
 
             if (nbCartesTirees == 2)
@@ -61,9 +76,11 @@ namespace BlackJack
                 Carte3.Show();
                 Carte3.ShowBack();
                 Carte3.Carte = TirerCarteAleatoire();
-                Thread.Sleep(500);
+                Thread.Sleep(300);
                 Carte3.ShowFace();
                 nbCartesTirees++;
+                joueur1.AjouterCarte(Carte3.Carte);
+                textBox1.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -71,9 +88,11 @@ namespace BlackJack
             {
                 Carte4.Show();
                 Carte4.Carte = TirerCarteAleatoire();
-                Thread.Sleep(500);
+                Thread.Sleep(300);
                 Carte4.ShowFace();
                 nbCartesTirees++;
+                joueur1.AjouterCarte(Carte4.Carte);
+                textBox1.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -81,9 +100,11 @@ namespace BlackJack
             {
                 Carte5.Show();
                 Carte5.Carte = TirerCarteAleatoire();
-                Thread.Sleep(500);
+                Thread.Sleep(300);
                 Carte5.ShowFace();
                 nbCartesTirees++;
+                joueur1.AjouterCarte(Carte5.Carte);
+                textBox1.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -91,11 +112,60 @@ namespace BlackJack
             {
                 Carte6.Show();
                 Carte6.Carte = TirerCarteAleatoire();
-                Thread.Sleep(500);
+                Thread.Sleep(300);
                 Carte6.ShowFace();
                 nbCartesTirees++;
+                joueur1.AjouterCarte(Carte6.Carte);
+                textBox1.Text = joueur1.Score.ToString();
                 return;
             }
+            if (nbCartesTirees == 6)
+            {
+                Carte7.Show();
+                Carte7.Carte = TirerCarteAleatoire();
+                Thread.Sleep(300);
+                Carte7.ShowFace();
+                nbCartesTirees++;
+                joueur1.AjouterCarte(Carte7.Carte);
+                textBox1.Text = joueur1.Score.ToString();
+                return;
+            }
+            if (nbCartesTirees == 7)
+            {
+                Carte8.Show();
+                Carte8.Carte = TirerCarteAleatoire();
+                Thread.Sleep(300);
+                Carte8.ShowFace();
+                nbCartesTirees++;
+                joueur1.AjouterCarte(Carte8.Carte);
+                textBox1.Text = joueur1.Score.ToString();
+                return;
+            }
+            if (nbCartesTirees == 8)
+            {
+                Carte9.Show();
+                Carte9.Carte = TirerCarteAleatoire();
+                Thread.Sleep(300);
+                Carte9.ShowFace();
+                nbCartesTirees++;
+                joueur1.AjouterCarte(Carte9.Carte);
+                textBox1.Text = joueur1.Score.ToString();
+                return;
+            }
+            if (nbCartesTirees == 9)
+            {
+                Carte10.Show();
+                Carte10.Carte = TirerCarteAleatoire();
+                Thread.Sleep(300);
+                Carte10.ShowFace();
+                nbCartesTirees++;
+                joueur1.AjouterCarte(Carte10.Carte);
+                textBox1.Text = joueur1.Score.ToString();
+                return;
+            }
+
+            
+            
         }
 
 
@@ -315,5 +385,30 @@ namespace BlackJack
                 MessageBox.Show("Vous n'avez plus d'argent pour miser !");
             }
         }
+
+        private void Carte7_Load(object sender, EventArgs e)
+        {
+            Carte7.Hide();
+        }
+
+        private void Carte8_Load(object sender, EventArgs e)
+        {
+            Carte8.Hide();
+        }
+
+        private void Carte9_Load(object sender, EventArgs e)
+        {
+            Carte9.Hide();
+        }
+
+        private void Carte10_Load(object sender, EventArgs e)
+        {
+            Carte10.Hide();
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+        }
+
     }
 }

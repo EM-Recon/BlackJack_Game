@@ -336,6 +336,7 @@
             Carte7.Name = "Carte7";
             Carte7.Size = new Size(79, 123);
             Carte7.TabIndex = 31;
+            Carte7.Load += Carte7_Load;
             // 
             // Carte8
             // 
@@ -344,6 +345,7 @@
             Carte8.Name = "Carte8";
             Carte8.Size = new Size(79, 123);
             Carte8.TabIndex = 32;
+            Carte8.Load += Carte8_Load;
             // 
             // Carte9
             // 
@@ -352,6 +354,7 @@
             Carte9.Name = "Carte9";
             Carte9.Size = new Size(79, 123);
             Carte9.TabIndex = 33;
+            Carte9.Load += Carte9_Load;
             // 
             // Carte10
             // 
@@ -360,6 +363,7 @@
             Carte10.Name = "Carte10";
             Carte10.Size = new Size(79, 123);
             Carte10.TabIndex = 34;
+            Carte10.Load += Carte10_Load;
             // 
             // textBox1
             // 
@@ -367,6 +371,7 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(117, 23);
             textBox1.TabIndex = 35;
+            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // TableDeBlackJack
             // 
