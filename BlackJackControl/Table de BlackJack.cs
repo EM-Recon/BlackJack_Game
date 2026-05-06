@@ -14,8 +14,6 @@ namespace BlackJack
 {
     public partial class TableDeBlackJack : Form
     {
-        int monArgent = 500;
-        int maMise = 0;
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
@@ -259,6 +257,7 @@ namespace BlackJack
                 Mise.Text = maMise.ToString();
                 soldes.Text = monArgent.ToString();
 
+
             }
             else
             {
@@ -274,6 +273,7 @@ namespace BlackJack
                 monArgent = monArgent - 5;
                 Mise.Text = maMise.ToString();
                 soldes.Text = monArgent.ToString();
+ 
 
             }
             else
@@ -291,7 +291,6 @@ namespace BlackJack
                 monArgent = monArgent - 10;
                 Mise.Text = maMise.ToString();
                 soldes.Text = monArgent.ToString();
-
             }
             else
             {
@@ -314,6 +313,10 @@ namespace BlackJack
             {
                 MessageBox.Show("Vous n'avez plus d'argent pour miser !");
             }
+        }
+
+        private void soldes_TextChanged(object sender, EventArgs e)
+        {
         }
     }
 }

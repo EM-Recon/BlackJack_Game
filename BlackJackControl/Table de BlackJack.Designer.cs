@@ -302,7 +302,8 @@
             soldes.Name = "soldes";
             soldes.Size = new Size(56, 23);
             soldes.TabIndex = 27;
-            soldes.Text = "Soldes";
+            soldes.Text = "300";
+            soldes.TextChanged += soldes_TextChanged;
             // 
             // Mise
             // 
@@ -450,5 +451,8 @@
         private BlackJackControl.CarteControl Carte9;
         private BlackJackControl.CarteControl Carte10;
         private TextBox textBox1;
+        int monArgent = 300;
+        int maMise = 0;
+
     }
 }
