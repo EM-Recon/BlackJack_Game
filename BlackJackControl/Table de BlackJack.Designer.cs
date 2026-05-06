@@ -161,7 +161,7 @@
             // Carte3
             // 
             Carte3.Carte = null;
-            Carte3.Location = new Point(331, 501);
+            Carte3.Location = new Point(258, 447);
             Carte3.Name = "Carte3";
             Carte3.Size = new Size(79, 123);
             Carte3.TabIndex = 11;
@@ -170,7 +170,7 @@
             // Carte4
             // 
             Carte4.Carte = null;
-            Carte4.Location = new Point(366, 476);
+            Carte4.Location = new Point(343, 447);
             Carte4.Name = "Carte4";
             Carte4.Size = new Size(79, 123);
             Carte4.TabIndex = 12;
@@ -179,7 +179,7 @@
             // Carte5
             // 
             Carte5.Carte = null;
-            Carte5.Location = new Point(399, 447);
+            Carte5.Location = new Point(428, 447);
             Carte5.Name = "Carte5";
             Carte5.Size = new Size(79, 123);
             Carte5.TabIndex = 13;
@@ -188,7 +188,7 @@
             // Carte6
             // 
             Carte6.Carte = null;
-            Carte6.Location = new Point(428, 404);
+            Carte6.Location = new Point(513, 447);
             Carte6.Name = "Carte6";
             Carte6.Size = new Size(79, 123);
             Carte6.TabIndex = 14;
@@ -321,6 +321,7 @@
             button_jeton_5.TabIndex = 24;
             button_jeton_5.Text = "button1";
             button_jeton_5.UseVisualStyleBackColor = true;
+            button_jeton_5.Click += button_jeton_5_Click;
             // 
             // button_jeton_10
             // 
@@ -330,6 +331,7 @@
             button_jeton_10.TabIndex = 25;
             button_jeton_10.Text = "button1";
             button_jeton_10.UseVisualStyleBackColor = true;
+            button_jeton_10.Click += button_jeton_10_Click;
             // 
             // button_jeton_25
             // 
@@ -339,6 +341,7 @@
             button_jeton_25.TabIndex = 26;
             button_jeton_25.Text = "button1";
             button_jeton_25.UseVisualStyleBackColor = true;
+            button_jeton_25.Click += button_jeton_25_Click;
             // 
             // soldes
             // 
@@ -376,7 +379,7 @@
             // Carte7
             // 
             Carte7.Carte = null;
-            Carte7.Location = new Point(522, 501);
+            Carte7.Location = new Point(296, 518);
             Carte7.Name = "Carte7";
             Carte7.Size = new Size(79, 123);
             Carte7.TabIndex = 31;
@@ -384,7 +387,7 @@
             // Carte8
             // 
             Carte8.Carte = null;
-            Carte8.Location = new Point(549, 476);
+            Carte8.Location = new Point(381, 518);
             Carte8.Name = "Carte8";
             Carte8.Size = new Size(79, 123);
             Carte8.TabIndex = 32;
@@ -392,7 +395,7 @@
             // Carte9
             // 
             Carte9.Carte = null;
-            Carte9.Location = new Point(578, 447);
+            Carte9.Location = new Point(466, 518);
             Carte9.Name = "Carte9";
             Carte9.Size = new Size(79, 123);
             Carte9.TabIndex = 33;
@@ -400,7 +403,7 @@
             // Carte10
             // 
             Carte10.Carte = null;
-            Carte10.Location = new Point(607, 404);
+            Carte10.Location = new Point(551, 518);
             Carte10.Name = "Carte10";
             Carte10.Size = new Size(79, 123);
             Carte10.TabIndex = 34;

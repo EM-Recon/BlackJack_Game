@@ -247,12 +247,13 @@ namespace BlackJack
 
         private void ButtonSurrender_Click(object sender, EventArgs e)
         {
-           ResetToInitialState();
+            ResetToInitialState();
         }
 
         private void button_jeton_1_Click(object sender, EventArgs e)
         {
-            if (monArgent >= 1){
+            if (monArgent >= 1)
+            {
                 maMise = maMise + 1;
                 monArgent = monArgent - 1;
                 Mise.Text = maMise.ToString();
@@ -261,7 +262,57 @@ namespace BlackJack
             }
             else
             {
-                 MessageBox.Show("Vous n'avez plus d'argent pour miser !");
+                MessageBox.Show("Vous n'avez plus d'argent pour miser !");
+            }
+        }
+
+        private void button_jeton_5_Click(object sender, EventArgs e)
+        {
+            if (monArgent >= 5)
+            {
+                maMise = maMise + 5;
+                monArgent = monArgent - 5;
+                Mise.Text = maMise.ToString();
+                soldes.Text = monArgent.ToString();
+
+            }
+            else
+            {
+                MessageBox.Show("Vous n'avez plus d'argent pour miser !");
+            }
+
+        }
+
+        private void button_jeton_10_Click(object sender, EventArgs e)
+        {
+            if (monArgent >= 10)
+            {
+                maMise = maMise + 10;
+                monArgent = monArgent - 10;
+                Mise.Text = maMise.ToString();
+                soldes.Text = monArgent.ToString();
+
+            }
+            else
+            {
+                MessageBox.Show("Vous n'avez plus d'argent pour miser !");
+            }
+
+        }
+
+        private void button_jeton_25_Click(object sender, EventArgs e)
+        {
+            if (monArgent >= 25)
+            {
+                maMise = maMise + 25;
+                monArgent = monArgent - 25;
+                Mise.Text = maMise.ToString();
+                soldes.Text = monArgent.ToString();
+
+            }
+            else
+            {
+                MessageBox.Show("Vous n'avez plus d'argent pour miser !");
             }
         }
     }
