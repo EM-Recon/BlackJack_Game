@@ -16,8 +16,6 @@ namespace BlackJack
     public partial class TableDeBlackJack : Form
     {
         Joueur joueur1 = new Joueur("Player1");
-        int monArgent = 500;
-        int maMise = 0;
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
@@ -427,9 +425,9 @@ namespace BlackJack
         {
         }
 
-    }
-}
-        }
+
+
+  
 
         private void soldes_TextChanged(object sender, EventArgs e)
         {
