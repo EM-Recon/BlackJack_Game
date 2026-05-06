@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace BlackJack
 {
@@ -19,6 +20,11 @@ namespace BlackJack
         {
             InitializeComponent();
             paquet = new PaquetDeCarte(52);
+            ButtonHit.Visible = false;
+            ButtonStand.Visible = false;
+            ButtonSplit.Visible = false;
+            ButtonDouble.Visible = false;
+            ButtonSurrender.Visible = false;
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -233,7 +239,7 @@ namespace BlackJack
             ButtonHit.Enabled = true;
             ButtonHit.BackColor = Color.White;
             ButtonHit.FlatStyle = FlatStyle.Standard;
-            
+
 
             ButtonStand.Enabled = false;
             ButtonStand.BackColor = Color.Transparent;
@@ -283,7 +289,7 @@ namespace BlackJack
                 monArgent = monArgent - 5;
                 Mise.Text = maMise.ToString();
                 soldes.Text = monArgent.ToString();
- 
+
 
             }
             else
@@ -328,5 +334,50 @@ namespace BlackJack
         private void soldes_TextChanged(object sender, EventArgs e)
         {
         }
+        public TableDeBlackJack(int soldeInitial)
+        {
+            InitializeComponent();
+            ButtonHit.Visible = false;
+            ButtonStand.Visible = false;
+            ButtonSplit.Visible = false;
+            ButtonDouble.Visible = false;
+            ButtonSurrender.Visible = false;
+
+            this.monArgent = soldeInitial;
+            this.maMise = 0;
+            MettreAJourAffichage();
+        }
+
+        private void button1_Click_3(object sender, EventArgs e)
+        {
+            if (maMise > 0)
+            {
+                ButtonHit.Visible = true;
+                ButtonStand.Visible = true;
+                ButtonSplit.Visible = true;
+                ButtonDouble.Visible = true;
+                ButtonSurrender.Visible = true;
+
+                button_jeton_1.Visible = false;
+                button_jeton_5.Visible = false;
+                button_jeton_10.Visible = false;
+                button_jeton_25.Visible = false;
+                button_miser.Visible = false;
+
+                
+
+            }
+            else
+            {
+                MessageBox.Show("Veuillez placer une mise avant de commencer la partie !");
+            }
+        }
+
+        private void MettreAJourAffichage()
+        {
+            Mise.Text = maMise.ToString() + "$";
+            soldes.Text = monArgent.ToString() + "$";
+        }
     }
 }
+

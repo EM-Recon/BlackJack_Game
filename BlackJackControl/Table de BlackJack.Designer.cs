@@ -62,6 +62,7 @@
             Carte9 = new BlackJackControl.CarteControl();
             Carte10 = new BlackJackControl.CarteControl();
             textBox1 = new TextBox();
+            button_miser = new Button();
             SuspendLayout();
             // 
             // Exit
@@ -368,6 +369,17 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(117, 23);
             textBox1.TabIndex = 35;
+            textBox1.Visible = false;
+            // 
+            // button_miser
+            // 
+            button_miser.Location = new Point(12, 518);
+            button_miser.Name = "button_miser";
+            button_miser.Size = new Size(55, 23);
+            button_miser.TabIndex = 36;
+            button_miser.Text = "Miser";
+            button_miser.UseVisualStyleBackColor = true;
+            button_miser.Click += button1_Click_3;
             // 
             // TableDeBlackJack
             // 
@@ -375,6 +387,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Green;
             ClientSize = new Size(894, 761);
+            Controls.Add(button_miser);
             Controls.Add(textBox1);
             Controls.Add(Carte10);
             Controls.Add(Carte9);
@@ -453,6 +466,8 @@
         private TextBox textBox1;
         int monArgent = 300;
         int maMise = 0;
-
+        private Button button_miser;
+        
     }
-}
+   
+    }
