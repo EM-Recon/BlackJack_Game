@@ -59,6 +59,7 @@ namespace BlackJack
             if (nbCartesTirees == 2)
             {
                 Carte3.Show();
+                Carte3.ShowBack();
                 Carte3.Carte = TirerCarteAleatoire();
                 Thread.Sleep(500);
                 Carte3.ShowFace();
