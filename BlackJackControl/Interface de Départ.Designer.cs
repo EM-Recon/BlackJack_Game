@@ -36,9 +36,11 @@
             // button1
             // 
             button1.BackColor = SystemColors.Control;
-            button1.Location = new Point(278, 83);
+            button1.Cursor = Cursors.Hand;
+            button1.Font = new Font("Segoe UI Black", 9F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            button1.Location = new Point(293, 158);
             button1.Name = "button1";
-            button1.Size = new Size(209, 107);
+            button1.Size = new Size(200, 50);
             button1.TabIndex = 0;
             button1.Text = "PLAY";
             button1.UseVisualStyleBackColor = false;
@@ -46,12 +48,15 @@
             // 
             // button2
             // 
-            button2.Location = new Point(278, 223);
+            button2.BackColor = Color.White;
+            button2.Cursor = Cursors.Hand;
+            button2.Font = new Font("Segoe UI Black", 9F, FontStyle.Bold | FontStyle.Italic);
+            button2.Location = new Point(293, 225);
             button2.Name = "button2";
-            button2.Size = new Size(209, 107);
+            button2.Size = new Size(200, 50);
             button2.TabIndex = 1;
             button2.Text = "EXIT";
-            button2.UseVisualStyleBackColor = true;
+            button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
             // Form1
