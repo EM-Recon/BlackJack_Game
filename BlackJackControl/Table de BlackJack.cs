@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Text;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -16,6 +17,7 @@ namespace BlackJack
     public partial class TableDeBlackJack : Form
     {
         Joueur joueur1 = new Joueur("Player1");
+        Joueur croupier = new Joueur("Croupier");
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
@@ -38,15 +40,21 @@ namespace BlackJack
 
         private void button1_Click_1(object sender, EventArgs e)
         {
-            textBox1.Visible = true;
-            textBox1.Enabled.ToString();
-            textBox1.Font = new Font(textBox1.Font.FontFamily, 30, FontStyle.Bold);
-            textBox1.TextAlign = HorizontalAlignment.Center;
-            
-            // Taille de la zone
-            textBox1.Size = new Size(60, 60);
-            // Clics suivants → tirer 1 carte à la fois
+            textboxJoueur.Visible = true;
+            textboxJoueur.Enabled.ToString();
+            textboxJoueur.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
+            textboxJoueur.TextAlign = HorizontalAlignment.Center;
 
+
+            // Taille de la zone
+            textboxJoueur.Size = new Size(60, 60);
+            // Clics suivants → tirer 1 carte à la fois
+            TirerCarte();
+
+
+        }
+        private void TirerCarte()
+        {
             // Premier clic → tirer 2 cartes
             if (nbCartesTirees == 0)
             {
@@ -54,25 +62,24 @@ namespace BlackJack
                 ButtonStand.BackColor = Color.White;
                 ButtonStand.FlatStyle = FlatStyle.Standard;
 
+
                 Carte1.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte1.Carte);
+                textBox1.Text = joueur1.Score.ToString();
                 CarteCroupier1.Carte = TirerCarteAleatoire();
                 Carte2.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte2.Carte);
+                textBox1.Text = joueur1.Score.ToString();
 
                 Carte2.ShowFace();
                 CarteCroupier1.ShowFace();
                 Carte1.ShowFace();
 
                 nbCartesTirees = 2;
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
+
             }
-            
-
-
-
-
 
 
             if (nbCartesTirees == 2)
@@ -84,7 +91,7 @@ namespace BlackJack
                 Carte3.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte3.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -96,7 +103,7 @@ namespace BlackJack
                 Carte4.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte4.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -108,7 +115,7 @@ namespace BlackJack
                 Carte5.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte5.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
 
@@ -120,7 +127,7 @@ namespace BlackJack
                 Carte6.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte6.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
             if (nbCartesTirees == 6)
@@ -131,7 +138,7 @@ namespace BlackJack
                 Carte7.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte7.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
             if (nbCartesTirees == 7)
@@ -142,7 +149,7 @@ namespace BlackJack
                 Carte8.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte8.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
             if (nbCartesTirees == 8)
@@ -153,7 +160,7 @@ namespace BlackJack
                 Carte9.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte9.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
             if (nbCartesTirees == 9)
@@ -164,13 +171,27 @@ namespace BlackJack
                 Carte10.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte10.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
+                return;
+            }
+        }
+         int nbCartesTireesCroupier = 0;
+        private void TirerCarteCroupier()
+        {
+            
+            if (nbCartesTireesCroupier == 0)
+            {
+                CarteCroupier2.Show();
+                CarteCroupier2.ShowBack();
+                CarteCroupier2.Carte = TirerCarteAleatoire();
+                Thread.Sleep(300);
+                CarteCroupier2.ShowFace();
+                nbCartesTirees++;
                 return;
             }
 
-            
-            
         }
+
 
 
         private CarteAvecImage TirerCarteAleatoire()
@@ -331,7 +352,7 @@ namespace BlackJack
             soldes.Text = monArgent.ToString();
             maMise = 0;
             Mise.Text = maMise.ToString();
-           
+
 
         }
 
@@ -434,7 +455,7 @@ namespace BlackJack
 
 
 
-  
+
 
         private void soldes_TextChanged(object sender, EventArgs e)
         {
@@ -469,7 +490,7 @@ namespace BlackJack
                 button_jeton_25.Visible = false;
                 button_miser.Visible = false;
 
-                
+
 
 
 
@@ -484,6 +505,72 @@ namespace BlackJack
         {
             Mise.Text = maMise.ToString() + "$";
             soldes.Text = monArgent.ToString() + "$";
+        }
+
+        private void verifierDefaite()
+        {
+            if (joueur1.Score > 21)
+            {
+                MessageBox.Show("Vous avez perdu votre score est de" + joueur1.Score + "supérieur à 21");
+                ResetToInitialState();
+
+            }
+        }
+
+        private void ButtonDouble_Click(object sender, EventArgs e)
+        {
+            Mise.Text = (maMise * 2).ToString();
+            monArgent = (monArgent - maMise);
+            soldes.Text = monArgent.ToString();
+            TirerCarte();
+            TirerCarteCroupier();
+
+            Cursor.Current = Cursors.Hand;
+
+            // HIT
+            ButtonHit.Enabled = false;
+            ButtonHit.BackColor = Color.White;
+            ButtonHit.FlatStyle = FlatStyle.Flat;
+            ButtonHit.ForeColor = Color.Red;
+            ButtonHit.Text = "...";
+
+
+            // SPLIT
+            ButtonSplit.Enabled = false;
+            ButtonSplit.BackColor = Color.White;
+            ButtonSplit.FlatStyle = FlatStyle.Flat;
+            ButtonSplit.ForeColor = Color.Red;
+            ButtonSplit.Text = "...";
+
+            // DOUBLE
+            ButtonDouble.Enabled = false;
+            ButtonDouble.BackColor = Color.White;
+            ButtonDouble.FlatStyle = FlatStyle.Flat;
+            ButtonDouble.ForeColor = Color.Red;
+            ButtonDouble.Text = "...";
+
+            // SURRENDER
+
+            ButtonSurrender.Enabled = false;
+            ButtonSurrender.BackColor = Color.White;
+            ButtonSurrender.FlatStyle = FlatStyle.Flat;
+            ButtonSurrender.ForeColor = Color.Red;
+            ButtonSurrender.Text = "...";
+
+            // STAND
+
+            ButtonStand.Enabled = false;
+            ButtonStand.BackColor = Color.White;
+            ButtonStand.FlatStyle = FlatStyle.Flat;
+            ButtonStand.ForeColor = Color.Red;
+            ButtonStand.Text = "...";
+
+
+        }
+
+        private void CarteCroupier2_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
