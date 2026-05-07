@@ -326,6 +326,13 @@ namespace BlackJack
             ButtonSurrender.Enabled = true;
             ButtonSurrender.BackColor = Color.White;
             ButtonSurrender.FlatStyle = FlatStyle.Standard;
+
+            monArgent = monArgent + (maMise / 2);
+            soldes.Text = monArgent.ToString();
+            maMise = 0;
+            Mise.Text = maMise.ToString();
+           
+
         }
 
 
