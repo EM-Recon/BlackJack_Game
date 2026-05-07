@@ -44,27 +44,17 @@ namespace BlackJack
             textboxJoueur.Enabled.ToString();
             textboxJoueur.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
             textboxJoueur.TextAlign = HorizontalAlignment.Center;
-
-
-            // Taille de la zone
             textboxJoueur.Size = new Size(60, 60);
-            // Clics suivants → tirer 1 carte à la fois
+
+            textboxCroupier.Visible = true;
+            textboxCroupier.Enabled.ToString();
+            textboxCroupier.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
+            textboxCroupier.TextAlign = HorizontalAlignment.Center;
+            textboxCroupier.Size = new Size(60, 60);
+
             TirerCarte();
-
-            if (nbCartesTirees == 0)
-            {
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
-                return;
-            }
-            if (nbCartesTirees == 2)
-            {
-                joueur1.AjouterCarte(Carte3.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
-                return;
-            }
-
+            textboxJoueur.Text = joueur1.Score.ToString();
+            verifierDefaite();
 
         }
         private void TirerCarte()
@@ -80,7 +70,11 @@ namespace BlackJack
                 Carte1.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte1.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+
                 CarteCroupier1.Carte = TirerCarteAleatoire();
+                croupier.AjouterCarte(CarteCroupier1.Carte);
+                textboxCroupier.Text = croupier.Score.ToString();
+
                 Carte2.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte2.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
@@ -91,7 +85,7 @@ namespace BlackJack
 
                 nbCartesTirees = 2;
                 textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
+                
                 return;
 
             }
@@ -106,8 +100,6 @@ namespace BlackJack
                 Carte3.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte3.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
 
@@ -119,8 +111,6 @@ namespace BlackJack
                 Carte4.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte4.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
 
@@ -132,8 +122,6 @@ namespace BlackJack
                 Carte5.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte5.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
 
@@ -145,8 +133,6 @@ namespace BlackJack
                 Carte6.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte6.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 6)
@@ -157,8 +143,6 @@ namespace BlackJack
                 Carte7.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte7.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 7)
@@ -169,8 +153,6 @@ namespace BlackJack
                 Carte8.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte8.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 8)
@@ -181,8 +163,6 @@ namespace BlackJack
                 Carte9.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte9.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 9)
@@ -193,7 +173,6 @@ namespace BlackJack
                 Carte10.ShowFace();
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte10.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
                 return;
             }
         }
@@ -201,15 +180,52 @@ namespace BlackJack
         private void TirerCarteCroupier()
         {
 
-            if (nbCartesTireesCroupier == 0)
+            if (croupier.Score < 17)
             {
-                CarteCroupier2.Show();
-                CarteCroupier2.ShowBack();
-                CarteCroupier2.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier2.ShowFace();
-                nbCartesTirees++;
-                return;
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier2.Show();
+                    CarteCroupier2.ShowBack();
+                    CarteCroupier2.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier2.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier2.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+
+                }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier3.Show();
+                    CarteCroupier3.ShowBack();
+                    CarteCroupier3.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier3.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+
+                }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier4.Show();
+                    CarteCroupier4.ShowBack();
+                    CarteCroupier4.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier4.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+
+                }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier5.Show();
+                    CarteCroupier5.ShowBack();
+                    CarteCroupier5.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier5.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+
+                }
             }
 
         }
@@ -557,7 +573,9 @@ namespace BlackJack
             monArgent = (monArgent - maMise);
             soldes.Text = monArgent.ToString();
             TirerCarte();
+            textboxJoueur.Text = joueur1.Score.ToString();
             TirerCarteCroupier();
+            verifierDefaite();
 
             Cursor.Current = Cursors.Hand;
 
@@ -603,6 +621,11 @@ namespace BlackJack
         }
 
         private void CarteCroupier2_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void CarteCroupier3_Load(object sender, EventArgs e)
         {
 
         }

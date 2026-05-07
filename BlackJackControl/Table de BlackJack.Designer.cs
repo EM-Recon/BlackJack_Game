@@ -133,6 +133,7 @@
             CarteCroupier3.Name = "CarteCroupier3";
             CarteCroupier3.Size = new Size(79, 123);
             CarteCroupier3.TabIndex = 7;
+            CarteCroupier3.Load += CarteCroupier3_Load;
             // 
             // CarteCroupier4
             // 
