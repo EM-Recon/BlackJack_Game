@@ -57,7 +57,7 @@ namespace BlackJack
             verifierDefaite();
 
 
-            
+
         }
         private void TirerCarte()
         {
@@ -68,7 +68,7 @@ namespace BlackJack
                 ButtonStand.BackColor = Color.White;
                 ButtonStand.FlatStyle = FlatStyle.Standard;
 
-                
+
                 Carte1.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte1.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
@@ -88,18 +88,17 @@ namespace BlackJack
                 nbCartesTirees = 2;
                 textboxJoueur.Text = joueur1.Score.ToString();
 
-                if (joueur1.Score == 21)
+                if (joueur1.Score == 21 && joueur1.Main.Count == 2)
                 {
-                    MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
-                    monArgent = monArgent + (maMise * 2);
-                    if (joueur1.Score == 21)
-                    {
-                        monArgent = monArgent + (maMise + (maMise * 2));
-                    }
+                    MessageBox.Show("Blackjack ! Vous gagnez 1,5x votre mise !");
+                    monArgent += (int)(maMise * 2.5); // gain classique : mise + 1,5x mise
                     maMise = 0;
+
                     joueur1.ViderMain();
                     croupier.ViderMain();
+                    ResetToInitialState();
                     MettreAJourAffichage();
+                    return;
                 }
 
                 return;
@@ -192,7 +191,7 @@ namespace BlackJack
                 return;
             }
         }
-        
+
         private void TirerCarteCroupier()
         {
             if (croupier.Score < 17)
@@ -299,25 +298,40 @@ namespace BlackJack
 
 
 
-            if (joueur1.Score <= 21)
+            if (joueur1.Score > 21)
             {
-                MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
+                MessageBox.Show("Perdu ! Vous avez dépassé 21.");
                 maMise = 0;
-                monArgent = monArgent + (maMise * 2);
-                joueur1.ViderMain();
-                croupier.ViderMain();
-                ResetToInitialState();
-                MettreAJourAffichage();
+            }
+            else if (croupier.Score > 21)
+            {
+                MessageBox.Show("Gagné ! Le croupier a dépassé 21.");
+                monArgent += maMise * 2;
+                maMise = 0;
+            }
+            else if (joueur1.Score > croupier.Score)
+            {
+                MessageBox.Show("Gagné ! Votre score est de " + joueur1.Score + ".");
+                monArgent += maMise * 2;
+                maMise = 0;
+            }
+            else if (joueur1.Score < croupier.Score)
+            {
+                MessageBox.Show("Perdu ! Votre score est de " + joueur1.Score + ".");
+                maMise = 0;
             }
             else
             {
-                MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
+                MessageBox.Show("Égalité !");
+                monArgent += maMise; // on rend la mise
                 maMise = 0;
-                joueur1.ViderMain();
-                croupier.ViderMain();
-                ResetToInitialState();
-                MettreAJourAffichage();
             }
+
+            // Reset du jeu
+            joueur1.ViderMain();
+            croupier.ViderMain();
+            ResetToInitialState();
+            MettreAJourAffichage();
 
         }
 
@@ -559,8 +573,8 @@ namespace BlackJack
 
         private void MettreAJourAffichage()
         {
-            Mise.Text = maMise.ToString() + "$";
-            soldes.Text = monArgent.ToString() + "$";
+            Mise.Text = maMise.ToString();
+            soldes.Text = monArgent.ToString();
             ButtonHit.Visible = false;
             ButtonStand.Visible = false;
             ButtonSplit.Visible = false;
@@ -630,7 +644,7 @@ namespace BlackJack
             textboxJoueur.Text = joueur1.Score.ToString();
             TirerCarteCroupier();
             verifierDefaite();
-            
+
             Cursor.Current = Cursors.Hand;
 
             // HIT
@@ -671,22 +685,40 @@ namespace BlackJack
             ButtonStand.ForeColor = Color.Red;
             ButtonStand.Text = "...";
 
-            if (joueur1.Score <= 21)
+            if (joueur1.Score > 21)
             {
-                MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
+                MessageBox.Show("Perdu ! Vous avez dépassé 21.");
                 maMise = 0;
-                monArgent = monArgent + (maMise * 2);
-                joueur1.ViderMain();
-                croupier.ViderMain();
-                MettreAJourAffichage();
             }
-            else { 
-                MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
+            else if (croupier.Score > 21)
+            {
+                MessageBox.Show("Gagné ! Le croupier a dépassé 21.");
+                monArgent += maMise * 2;
                 maMise = 0;
-                joueur1.ViderMain();
-                croupier.ViderMain();
-                MettreAJourAffichage();
             }
+            else if (joueur1.Score > croupier.Score)
+            {
+                MessageBox.Show("Gagné ! Votre score est de " + joueur1.Score + ".");
+                monArgent += maMise * 2;
+                maMise = 0;
+            }
+            else if (joueur1.Score < croupier.Score)
+            {
+                MessageBox.Show("Perdu ! Votre score est de " + joueur1.Score + ".");
+                maMise = 0;
+            }
+            else
+            {
+                MessageBox.Show("Égalité !");
+                monArgent += maMise; // on rend la mise
+                maMise = 0;
+            }
+
+            // Reset du jeu
+            joueur1.ViderMain();
+            croupier.ViderMain();
+            ResetToInitialState();
+            MettreAJourAffichage();
 
         }
 
@@ -735,6 +767,11 @@ namespace BlackJack
         }
 
         private void TableDeBlackJack_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
         {
 
         }
