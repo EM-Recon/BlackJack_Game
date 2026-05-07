@@ -262,25 +262,20 @@ namespace BlackJack
 
             // HIT
             ButtonHit.Enabled = false;
-            ButtonHit.BackColor = Color.White;
-            ButtonHit.FlatStyle = FlatStyle.Flat;
-            ButtonHit.ForeColor = Color.Red;
-            
+            ButtonHit.Visible = false;
+
 
 
             // SPLIT
             ButtonSplit.Enabled = false;
-            ButtonSplit.BackColor = Color.White;
-            ButtonSplit.FlatStyle = FlatStyle.Flat;
-            ButtonSplit.ForeColor = Color.Red;
-            
+            ButtonSplit.Visible = false;
+
 
             // DOUBLE
             ButtonDouble.Enabled = false;
-            ButtonDouble.BackColor = Color.White;
-            ButtonDouble.FlatStyle = FlatStyle.Flat;
-            ButtonDouble.ForeColor = Color.Red;
-            
+            ButtonDouble.Visible = false;
+
+
 
             // SURRENDER
 
