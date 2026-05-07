@@ -42,7 +42,7 @@
             }
             Score = total;
         }
-    }
+   
                 // Ajustement des As si on dépasse 21
                 while (total > 21 && nbAs > 0)
                 {
@@ -52,7 +52,7 @@
 
                 Score = total;
             }
-        }
+  
             public void ViderMain()
         {
             Main.Clear();
