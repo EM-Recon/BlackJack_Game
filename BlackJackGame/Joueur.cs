@@ -38,7 +38,6 @@
                 total -= 10; // un As passe de 11 à 1
                 nbAs--;
             }
-
             Score = total;
         }
     }

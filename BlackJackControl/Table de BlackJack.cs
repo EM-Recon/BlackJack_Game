@@ -44,11 +44,14 @@ namespace BlackJack
             textboxJoueur.Enabled.ToString();
             textboxJoueur.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
             textboxJoueur.TextAlign = HorizontalAlignment.Center;
-
-
-            // Taille de la zone
             textboxJoueur.Size = new Size(60, 60);
-            // Clics suivants → tirer 1 carte à la fois
+
+            textboxCroupier.Visible = true;
+            textboxCroupier.Enabled.ToString();
+            textboxCroupier.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
+            textboxCroupier.TextAlign = HorizontalAlignment.Center;
+            textboxCroupier.Size = new Size(60, 60);
+
             TirerCarte();
 
 
@@ -66,7 +69,11 @@ namespace BlackJack
                 Carte1.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte1.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+
                 CarteCroupier1.Carte = TirerCarteAleatoire();
+                croupier.AjouterCarte(CarteCroupier1.Carte);
+                textboxCroupier.Text = croupier.Score.ToString();
+
                 Carte2.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte2.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
@@ -175,21 +182,58 @@ namespace BlackJack
                 return;
             }
         }
-         int nbCartesTireesCroupier = 0;
+         
         private void TirerCarteCroupier()
         {
             
-            if (nbCartesTireesCroupier == 0)
-            {
-                CarteCroupier2.Show();
-                CarteCroupier2.ShowBack();
-                CarteCroupier2.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier2.ShowFace();
-                nbCartesTirees++;
-                return;
+            if (croupier.Score < 17)
+             {
+                 if (croupier.Score<17)
+                 {
+                     CarteCroupier2.Show();
+                     CarteCroupier2.ShowBack();
+                     CarteCroupier2.Carte = TirerCarteAleatoire();
+                     Thread.Sleep(300);
+                     CarteCroupier2.ShowFace();
+                     croupier.AjouterCarte(CarteCroupier2.Carte);
+                     textboxCroupier.Text = croupier.Score.ToString();
+                     
+                 }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier3.Show();
+                    CarteCroupier3.ShowBack();
+                    CarteCroupier3.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier3.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+                    
+                }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier4.Show();
+                    CarteCroupier4.ShowBack();
+                    CarteCroupier4.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier4.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+                    
+                }
+                if (croupier.Score < 17)
+                {
+                    CarteCroupier5.Show();
+                    CarteCroupier5.ShowBack();
+                    CarteCroupier5.Carte = TirerCarteAleatoire();
+                    Thread.Sleep(300);
+                    CarteCroupier3.ShowFace();
+                    croupier.AjouterCarte(CarteCroupier5.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+                    
+                }
             }
-
+            
         }
 
 
