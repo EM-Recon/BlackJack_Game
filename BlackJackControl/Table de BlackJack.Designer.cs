@@ -141,6 +141,7 @@
             CarteCroupier4.Name = "CarteCroupier4";
             CarteCroupier4.Size = new Size(79, 123);
             CarteCroupier4.TabIndex = 8;
+            CarteCroupier4.Load += CarteCroupier4_Load;
             // 
             // CarteCroupier5
             // 
@@ -149,6 +150,7 @@
             CarteCroupier5.Name = "CarteCroupier5";
             CarteCroupier5.Size = new Size(79, 123);
             CarteCroupier5.TabIndex = 9;
+            CarteCroupier5.Load += CarteCroupier5_Load;
             // 
             // CarteCroupier6
             // 
@@ -157,6 +159,7 @@
             CarteCroupier6.Name = "CarteCroupier6";
             CarteCroupier6.Size = new Size(79, 123);
             CarteCroupier6.TabIndex = 10;
+            CarteCroupier6.Load += CarteCroupier6_Load;
             // 
             // Carte3
             // 
@@ -401,6 +404,7 @@
             CarteCroupier7.Name = "CarteCroupier7";
             CarteCroupier7.Size = new Size(79, 123);
             CarteCroupier7.TabIndex = 37;
+            CarteCroupier7.Load += CarteCroupier7_Load;
             // 
             // CarteCroupier8
             // 
@@ -409,6 +413,7 @@
             CarteCroupier8.Name = "CarteCroupier8";
             CarteCroupier8.Size = new Size(79, 123);
             CarteCroupier8.TabIndex = 38;
+            CarteCroupier8.Load += CarteCroupier8_Load;
             // 
             // CarteCroupier9
             // 
@@ -417,6 +422,7 @@
             CarteCroupier9.Name = "CarteCroupier9";
             CarteCroupier9.Size = new Size(79, 123);
             CarteCroupier9.TabIndex = 39;
+            CarteCroupier9.Load += CarteCroupier9_Load;
             // 
             // CarteCroupier10
             // 
@@ -425,6 +431,7 @@
             CarteCroupier10.Name = "CarteCroupier10";
             CarteCroupier10.Size = new Size(79, 123);
             CarteCroupier10.TabIndex = 40;
+            CarteCroupier10.Load += CarteCroupier10_Load;
             // 
             // textboxCroupier
             // 
