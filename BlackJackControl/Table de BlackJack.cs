@@ -56,6 +56,8 @@ namespace BlackJack
             textboxJoueur.Text = joueur1.Score.ToString();
             verifierDefaite();
 
+
+            
         }
         private void TirerCarte()
         {
@@ -85,6 +87,20 @@ namespace BlackJack
 
                 nbCartesTirees = 2;
                 textboxJoueur.Text = joueur1.Score.ToString();
+
+                if (joueur1.Score == 21)
+                {
+                    MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
+                    monArgent = monArgent + (maMise * 2);
+                    if (joueur1.Score == 21)
+                    {
+                        monArgent = monArgent + (maMise + (maMise * 2));
+                    }
+                    maMise = 0;
+                    joueur1.ViderMain();
+                    croupier.ViderMain();
+                    MettreAJourAffichage();
+                }
 
                 return;
 
@@ -182,8 +198,7 @@ namespace BlackJack
             if (croupier.Score < 17)
             {
                 CarteCroupier2.Show();
-                CarteCroupier2.Carte = new CarteAvecImage(1, Couleur.Coeur, 14);
-                //CarteCroupier2.Carte = TirerCarteAleatoire();
+                CarteCroupier2.Carte = TirerCarteAleatoire();
                 Thread.Sleep(300);
                 CarteCroupier2.ShowFace();
                 croupier.AjouterCarte(CarteCroupier2.Carte);
@@ -290,7 +305,25 @@ namespace BlackJack
             ButtonSurrender.ForeColor = Color.Red;
             ButtonSurrender.Text = "...";
 
-
+            if (joueur1.Score <= 21)
+            {
+                MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
+                maMise = 0;
+                monArgent = monArgent + (maMise * 2);
+                joueur1.ViderMain();
+                croupier.ViderMain();
+                ResetToInitialState();
+                MettreAJourAffichage();
+            }
+            else
+            {
+                MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
+                maMise = 0;
+                joueur1.ViderMain();
+                croupier.ViderMain();
+                ResetToInitialState();
+                MettreAJourAffichage();
+            }
 
         }
 
@@ -357,7 +390,7 @@ namespace BlackJack
             Carte4.Hide();
             Carte5.Hide();
             Carte6.Hide();
-            CarteCroupier1.Hide();
+            CarteCroupier1.ShowBack();
 
             // Boutons comme au début
             ButtonHit.Enabled = true;
@@ -534,6 +567,44 @@ namespace BlackJack
         {
             Mise.Text = maMise.ToString() + "$";
             soldes.Text = monArgent.ToString() + "$";
+            ButtonHit.Visible = false;
+            ButtonStand.Visible = false;
+            ButtonSplit.Visible = false;
+            ButtonDouble.Visible = false;
+            ButtonSurrender.Visible = false;
+
+            button_jeton_1.Visible = true;
+            button_jeton_5.Visible = true;
+            button_jeton_10.Visible = true;
+            button_jeton_25.Visible = true;
+            button_miser.Visible = true;
+
+            Carte1.ShowBack();
+            Carte2.ShowBack();
+            Carte3.Hide();
+            Carte4.Hide();
+            Carte5.Hide();
+            Carte6.Hide();
+            Carte7.Hide();
+            Carte8.Hide();
+            Carte9.Hide();
+            Carte10.Hide();
+            CarteCroupier1.ShowBack();
+            CarteCroupier2.Hide();
+            CarteCroupier3.Hide();
+            CarteCroupier4.Hide();
+            CarteCroupier5.Hide();
+            CarteCroupier6.Hide();
+            CarteCroupier7.Hide();
+            CarteCroupier8.Hide();
+            CarteCroupier9.Hide();
+            CarteCroupier10.Hide();
+
+            nbCartesTirees = 0;
+            joueur1.Main.Clear();
+            croupier.Main.Clear();
+            textboxJoueur.Text = joueur1.Score.ToString();
+            textboxCroupier.Text = croupier.Score.ToString();
         }
 
         private void verifierDefaite()
@@ -542,23 +613,17 @@ namespace BlackJack
             {
                 MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
                 maMise = 0;
+                joueur1.ViderMain();
+                croupier.ViderMain();
                 MettreAJourAffichage();
-                ButtonHit.Visible = false;
-                ButtonStand.Visible = false;
-                ButtonSplit.Visible = false;
-                ButtonDouble.Visible = false;
-                ButtonSurrender.Visible = false;
-
-                button_jeton_1.Visible = true;
-                button_jeton_5.Visible = true;
-                button_jeton_10.Visible = true;
-                button_jeton_25.Visible = true;
-                button_miser.Visible = true;
-
-                nbCartesTirees = 0;
-                joueur1.Main.Clear();
-                croupier.Main.Clear();
-
+            }
+            if (croupier.Score > 21)
+            {
+                monArgent = monArgent + (maMise * 2);
+                maMise = 0;
+                joueur1.ViderMain();
+                croupier.ViderMain();
+                MettreAJourAffichage();
             }
         }
 
@@ -571,7 +636,7 @@ namespace BlackJack
             textboxJoueur.Text = joueur1.Score.ToString();
             TirerCarteCroupier();
             verifierDefaite();
-
+            
             Cursor.Current = Cursors.Hand;
 
             // HIT
@@ -612,6 +677,22 @@ namespace BlackJack
             ButtonStand.ForeColor = Color.Red;
             ButtonStand.Text = "...";
 
+            if (joueur1.Score <= 21)
+            {
+                MessageBox.Show("Vous avez gagné votre score est de " + joueur1.Score + " !");
+                maMise = 0;
+                monArgent = monArgent + (maMise * 2);
+                joueur1.ViderMain();
+                croupier.ViderMain();
+                MettreAJourAffichage();
+            }
+            else { 
+                MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
+                maMise = 0;
+                joueur1.ViderMain();
+                croupier.ViderMain();
+                MettreAJourAffichage();
+            }
 
         }
 
