@@ -169,7 +169,14 @@ namespace BlackJack
             }
 
             
-            
+        }
+        private void vérifierDéfaite()
+        {
+            if (joueur1.Score > 21)
+            {
+                MessageBox.Show("Vous avez perdu ! Votre score dépasse 21.");
+                ResetToInitialState();
+            }
         }
 
 
