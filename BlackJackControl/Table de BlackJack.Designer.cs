@@ -73,22 +73,28 @@
             // 
             // Exit
             // 
-            Exit.Location = new Point(947, 788);
+            Exit.BackColor = Color.Transparent;
+            Exit.BackgroundImage = (Image)resources.GetObject("Exit.BackgroundImage");
+            Exit.BackgroundImageLayout = ImageLayout.Zoom;
+            Exit.FlatStyle = FlatStyle.Popup;
+            Exit.Location = new Point(955, 774);
             Exit.Name = "Exit";
-            Exit.Size = new Size(75, 23);
+            Exit.Size = new Size(113, 70);
             Exit.TabIndex = 0;
-            Exit.Text = "Exit";
-            Exit.UseVisualStyleBackColor = true;
+            Exit.UseVisualStyleBackColor = false;
             Exit.Click += button1_Click;
             // 
             // ButtonHit
             // 
-            ButtonHit.Location = new Point(161, 798);
+            ButtonHit.BackColor = Color.Transparent;
+            ButtonHit.BackgroundImage = (Image)resources.GetObject("ButtonHit.BackgroundImage");
+            ButtonHit.BackgroundImageLayout = ImageLayout.Zoom;
+            ButtonHit.FlatStyle = FlatStyle.Popup;
+            ButtonHit.Location = new Point(194, 757);
             ButtonHit.Name = "ButtonHit";
-            ButtonHit.Size = new Size(79, 23);
+            ButtonHit.Size = new Size(115, 54);
             ButtonHit.TabIndex = 2;
-            ButtonHit.Text = "Hit";
-            ButtonHit.UseVisualStyleBackColor = true;
+            ButtonHit.UseVisualStyleBackColor = false;
             ButtonHit.Click += button1_Click_1;
             // 
             // Carte1
@@ -200,45 +206,55 @@
             // 
             // ButtonSplit
             // 
-            ButtonSplit.Location = new Point(456, 798);
+            ButtonSplit.BackColor = Color.Transparent;
+            ButtonSplit.BackgroundImage = (Image)resources.GetObject("ButtonSplit.BackgroundImage");
+            ButtonSplit.BackgroundImageLayout = ImageLayout.Zoom;
+            ButtonSplit.FlatStyle = FlatStyle.Popup;
+            ButtonSplit.Location = new Point(502, 757);
             ButtonSplit.Name = "ButtonSplit";
-            ButtonSplit.Size = new Size(79, 23);
+            ButtonSplit.Size = new Size(115, 54);
             ButtonSplit.TabIndex = 15;
-            ButtonSplit.Text = "Split";
-            ButtonSplit.UseVisualStyleBackColor = true;
+            ButtonSplit.UseVisualStyleBackColor = false;
             ButtonSplit.Click += button1_Click_2;
             // 
             // ButtonStand
             // 
             ButtonStand.BackColor = Color.Transparent;
+            ButtonStand.BackgroundImage = (Image)resources.GetObject("ButtonStand.BackgroundImage");
+            ButtonStand.BackgroundImageLayout = ImageLayout.Zoom;
             ButtonStand.Enabled = false;
-            ButtonStand.FlatStyle = FlatStyle.Flat;
-            ButtonStand.Location = new Point(258, 798);
+            ButtonStand.FlatStyle = FlatStyle.Popup;
+            ButtonStand.Location = new Point(327, 755);
             ButtonStand.Name = "ButtonStand";
-            ButtonStand.Size = new Size(79, 23);
+            ButtonStand.Size = new Size(115, 54);
             ButtonStand.TabIndex = 16;
-            ButtonStand.Text = "Stand";
             ButtonStand.UseVisualStyleBackColor = false;
             ButtonStand.Click += button2_Click;
             // 
             // ButtonDouble
             // 
-            ButtonDouble.Location = new Point(551, 798);
+            ButtonDouble.BackColor = Color.Transparent;
+            ButtonDouble.BackgroundImage = (Image)resources.GetObject("ButtonDouble.BackgroundImage");
+            ButtonDouble.BackgroundImageLayout = ImageLayout.Zoom;
+            ButtonDouble.FlatStyle = FlatStyle.Popup;
+            ButtonDouble.Location = new Point(640, 757);
             ButtonDouble.Name = "ButtonDouble";
-            ButtonDouble.Size = new Size(78, 23);
+            ButtonDouble.Size = new Size(115, 54);
             ButtonDouble.TabIndex = 17;
-            ButtonDouble.Text = "Double";
-            ButtonDouble.UseVisualStyleBackColor = true;
+            ButtonDouble.UseVisualStyleBackColor = false;
             ButtonDouble.Click += ButtonDouble_Click;
             // 
             // ButtonSurrender
             // 
-            ButtonSurrender.Location = new Point(647, 798);
+            ButtonSurrender.BackColor = Color.Transparent;
+            ButtonSurrender.BackgroundImage = (Image)resources.GetObject("ButtonSurrender.BackgroundImage");
+            ButtonSurrender.BackgroundImageLayout = ImageLayout.Zoom;
+            ButtonSurrender.FlatStyle = FlatStyle.Popup;
+            ButtonSurrender.Location = new Point(777, 753);
             ButtonSurrender.Name = "ButtonSurrender";
-            ButtonSurrender.Size = new Size(75, 23);
+            ButtonSurrender.Size = new Size(126, 58);
             ButtonSurrender.TabIndex = 18;
-            ButtonSurrender.Text = "Surrender";
-            ButtonSurrender.UseVisualStyleBackColor = true;
+            ButtonSurrender.UseVisualStyleBackColor = false;
             ButtonSurrender.Click += ButtonSurrender_Click;
             // 
             // carteControl1
@@ -267,44 +283,48 @@
             // 
             // button_jeton_1
             // 
-            button_jeton_1.BackgroundImage = BlackJackControl.Resources.jeton_1_euro;
+            button_jeton_1.BackColor = Color.Transparent;
+            button_jeton_1.BackgroundImage = (Image)resources.GetObject("button_jeton_1.BackgroundImage");
             button_jeton_1.BackgroundImageLayout = ImageLayout.Stretch;
-            button_jeton_1.Location = new Point(54, 500);
+            button_jeton_1.ForeColor = SystemColors.InfoText;
+            button_jeton_1.Image = (Image)resources.GetObject("button_jeton_1.Image");
+            button_jeton_1.Location = new Point(39, 488);
             button_jeton_1.Name = "button_jeton_1";
-            button_jeton_1.Size = new Size(54, 56);
+            button_jeton_1.Size = new Size(79, 69);
             button_jeton_1.TabIndex = 23;
-            button_jeton_1.UseVisualStyleBackColor = true;
+            button_jeton_1.UseVisualStyleBackColor = false;
             button_jeton_1.Click += button_jeton_1_Click;
             // 
             // button_jeton_5
             // 
-            button_jeton_5.BackgroundImage = BlackJackControl.Resources.jeton_5_euros;
+            button_jeton_5.BackColor = Color.Transparent;
+            button_jeton_5.BackgroundImage = (Image)resources.GetObject("button_jeton_5.BackgroundImage");
             button_jeton_5.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_5.Location = new Point(53, 429);
+            button_jeton_5.Location = new Point(39, 422);
             button_jeton_5.Name = "button_jeton_5";
-            button_jeton_5.Size = new Size(55, 56);
+            button_jeton_5.Size = new Size(79, 69);
             button_jeton_5.TabIndex = 24;
-            button_jeton_5.UseVisualStyleBackColor = true;
+            button_jeton_5.UseVisualStyleBackColor = false;
             button_jeton_5.Click += button_jeton_5_Click;
             // 
             // button_jeton_10
             // 
-            button_jeton_10.BackgroundImage = BlackJackControl.Resources.jeton_10_euros;
+            button_jeton_10.BackgroundImage = (Image)resources.GetObject("button_jeton_10.BackgroundImage");
             button_jeton_10.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_10.Location = new Point(54, 360);
+            button_jeton_10.Location = new Point(39, 360);
             button_jeton_10.Name = "button_jeton_10";
-            button_jeton_10.Size = new Size(54, 56);
+            button_jeton_10.Size = new Size(79, 69);
             button_jeton_10.TabIndex = 25;
             button_jeton_10.UseVisualStyleBackColor = true;
             button_jeton_10.Click += button_jeton_10_Click;
             // 
             // button_jeton_25
             // 
-            button_jeton_25.BackgroundImage = BlackJackControl.Resources.jeton_25_euros;
+            button_jeton_25.BackgroundImage = (Image)resources.GetObject("button_jeton_25.BackgroundImage");
             button_jeton_25.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_25.Location = new Point(54, 296);
+            button_jeton_25.Location = new Point(39, 296);
             button_jeton_25.Name = "button_jeton_25";
-            button_jeton_25.Size = new Size(54, 56);
+            button_jeton_25.Size = new Size(79, 69);
             button_jeton_25.TabIndex = 26;
             button_jeton_25.UseVisualStyleBackColor = true;
             button_jeton_25.Click += button_jeton_25_Click;
@@ -390,12 +410,15 @@
             // 
             // button_miser
             // 
-            button_miser.Location = new Point(53, 582);
+            button_miser.BackColor = Color.Transparent;
+            button_miser.BackgroundImage = (Image)resources.GetObject("button_miser.BackgroundImage");
+            button_miser.BackgroundImageLayout = ImageLayout.Zoom;
+            button_miser.FlatStyle = FlatStyle.Popup;
+            button_miser.Location = new Point(29, 583);
             button_miser.Name = "button_miser";
-            button_miser.Size = new Size(55, 23);
+            button_miser.Size = new Size(104, 51);
             button_miser.TabIndex = 36;
-            button_miser.Text = "Miser";
-            button_miser.UseVisualStyleBackColor = true;
+            button_miser.UseVisualStyleBackColor = false;
             button_miser.Click += button1_Click_3;
             // 
             // CarteCroupier7
@@ -490,6 +513,7 @@
             Controls.Add(button_jeton_10);
             Controls.Add(button_jeton_5);
             Controls.Add(button_jeton_1);
+            ForeColor = SystemColors.WindowText;
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
             Load += TableDeBlackJack_Load;
