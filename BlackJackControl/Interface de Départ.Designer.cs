@@ -28,9 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             button1 = new Button();
             button2 = new Button();
+            lblHeure = new Label();
+            timer1 = new System.Windows.Forms.Timer(components);
             SuspendLayout();
             // 
             // button1
@@ -59,6 +62,22 @@
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
+            // lblHeure
+            // 
+            lblHeure.AutoSize = true;
+            lblHeure.BackColor = Color.Transparent;
+            lblHeure.ForeColor = Color.Red;
+            lblHeure.Location = new Point(12, 426);
+            lblHeure.Name = "lblHeure";
+            lblHeure.Size = new Size(0, 15);
+            lblHeure.TabIndex = 2;
+            // 
+            // timer1
+            // 
+            timer1.Enabled = true;
+            timer1.Interval = 1000;
+            timer1.Tick += timer1_Tick;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -66,16 +85,20 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(800, 450);
+            Controls.Add(lblHeure);
             Controls.Add(button2);
             Controls.Add(button1);
             Name = "Form1";
             Text = "Interface de Départ";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button button1;
         private Button button2;
+        private Label lblHeure;
+        private System.Windows.Forms.Timer timer1;
     }
 }

@@ -117,11 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <metadata name="timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="$this.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAB4AAAAQ4CAIAAABnsVYUAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vwAADr8BOAVTJAAA/7JJREFUeF7s/Yd321a2N34Tjb13sPfem3rvzZZ7d3oyKZPJlEymz9x7n/J73r/6
+        vAAADrwBlbxySQAA/7JJREFUeF7s/Yd321a2N34Tjb13sPfem3rvzZZ7d3oyKZPJlEymz9x7n/J73r/6
         XXufA/CgkKJk2XFm7PVdWYokyyREADwfbOxt8QqcPjzn5Xk2Hp5zm8VFIswNfo/uL3p49Z+zQHiLj7f4
         ec7Pcz741zWPx0PDq3FjnCLnEDm7YFFj4y1WJSJvEXgLz2EsJJwageME8iUmImeRmFh5DjP9mTaMnbc4
         eItTGxdvMXmOdAPCkyLPzg9PExLguSDPk4R5PgLhojwX47k4z8s8nzAkKQhzwn6nzPMxno9wkDDHBzk+
