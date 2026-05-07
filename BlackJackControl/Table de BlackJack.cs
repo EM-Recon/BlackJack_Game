@@ -487,7 +487,7 @@ namespace BlackJack
         {
             if (joueur1.Score > 21)
             {
-                MessageBox.Show("Vous avez perdu ! Votre score dépasse 21.");
+                MessageBox.Show("Vous avez perdu votre score est de" + joueur1.Score + "supérieur à 21");
                 ResetToInitialState();
 
             }
