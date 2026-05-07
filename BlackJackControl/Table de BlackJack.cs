@@ -197,10 +197,10 @@ namespace BlackJack
                 return;
             }
         }
-         int nbCartesTireesCroupier = 0;
+        int nbCartesTireesCroupier = 0;
         private void TirerCarteCroupier()
         {
-            
+
             if (nbCartesTireesCroupier == 0)
             {
                 CarteCroupier2.Show();
@@ -512,10 +512,6 @@ namespace BlackJack
                 button_jeton_25.Visible = false;
                 button_miser.Visible = false;
 
-
-
-
-
             }
             else
             {
@@ -549,6 +545,8 @@ namespace BlackJack
                 button_miser.Visible = true;
 
                 nbCartesTirees = 0;
+                joueur1.Main.Clear();
+                croupier.Main.Clear();
 
             }
         }
@@ -605,6 +603,11 @@ namespace BlackJack
         }
 
         private void CarteCroupier2_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void TableDeBlackJack_Load(object sender, EventArgs e)
         {
 
         }

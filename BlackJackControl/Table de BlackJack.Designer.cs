@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TableDeBlackJack));
             Exit = new Button();
             ButtonHit = new Button();
             Carte1 = new BlackJackControl.CarteControl();
@@ -72,7 +73,7 @@
             // 
             // Exit
             // 
-            Exit.Location = new Point(728, 753);
+            Exit.Location = new Point(947, 788);
             Exit.Name = "Exit";
             Exit.Size = new Size(75, 23);
             Exit.TabIndex = 0;
@@ -82,7 +83,7 @@
             // 
             // ButtonHit
             // 
-            ButtonHit.Location = new Point(133, 753);
+            ButtonHit.Location = new Point(161, 798);
             ButtonHit.Name = "ButtonHit";
             ButtonHit.Size = new Size(79, 23);
             ButtonHit.TabIndex = 2;
@@ -93,7 +94,7 @@
             // Carte1
             // 
             Carte1.Carte = null;
-            Carte1.Location = new Point(133, 576);
+            Carte1.Location = new Point(502, 399);
             Carte1.Name = "Carte1";
             Carte1.Size = new Size(79, 123);
             Carte1.TabIndex = 3;
@@ -102,7 +103,7 @@
             // Carte2
             // 
             Carte2.Carte = null;
-            Carte2.Location = new Point(173, 518);
+            Carte2.Location = new Point(535, 419);
             Carte2.Name = "Carte2";
             Carte2.Size = new Size(79, 123);
             Carte2.TabIndex = 4;
@@ -111,7 +112,7 @@
             // CarteCroupier1
             // 
             CarteCroupier1.Carte = null;
-            CarteCroupier1.Location = new Point(133, 179);
+            CarteCroupier1.Location = new Point(285, 115);
             CarteCroupier1.Name = "CarteCroupier1";
             CarteCroupier1.Size = new Size(79, 123);
             CarteCroupier1.TabIndex = 5;
@@ -119,7 +120,7 @@
             // CarteCroupier2
             // 
             CarteCroupier2.Carte = null;
-            CarteCroupier2.Location = new Point(173, 117);
+            CarteCroupier2.Location = new Point(327, 84);
             CarteCroupier2.Name = "CarteCroupier2";
             CarteCroupier2.Size = new Size(79, 123);
             CarteCroupier2.TabIndex = 6;
@@ -128,7 +129,7 @@
             // CarteCroupier3
             // 
             CarteCroupier3.Carte = null;
-            CarteCroupier3.Location = new Point(258, 117);
+            CarteCroupier3.Location = new Point(442, 66);
             CarteCroupier3.Name = "CarteCroupier3";
             CarteCroupier3.Size = new Size(79, 123);
             CarteCroupier3.TabIndex = 7;
@@ -136,7 +137,7 @@
             // CarteCroupier4
             // 
             CarteCroupier4.Carte = null;
-            CarteCroupier4.Location = new Point(343, 117);
+            CarteCroupier4.Location = new Point(492, 12);
             CarteCroupier4.Name = "CarteCroupier4";
             CarteCroupier4.Size = new Size(79, 123);
             CarteCroupier4.TabIndex = 8;
@@ -144,7 +145,7 @@
             // CarteCroupier5
             // 
             CarteCroupier5.Carte = null;
-            CarteCroupier5.Location = new Point(428, 117);
+            CarteCroupier5.Location = new Point(577, 66);
             CarteCroupier5.Name = "CarteCroupier5";
             CarteCroupier5.Size = new Size(79, 123);
             CarteCroupier5.TabIndex = 9;
@@ -152,7 +153,7 @@
             // CarteCroupier6
             // 
             CarteCroupier6.Carte = null;
-            CarteCroupier6.Location = new Point(513, 117);
+            CarteCroupier6.Location = new Point(610, 12);
             CarteCroupier6.Name = "CarteCroupier6";
             CarteCroupier6.Size = new Size(79, 123);
             CarteCroupier6.TabIndex = 10;
@@ -160,7 +161,7 @@
             // Carte3
             // 
             Carte3.Carte = null;
-            Carte3.Location = new Point(258, 518);
+            Carte3.Location = new Point(213, 548);
             Carte3.Name = "Carte3";
             Carte3.Size = new Size(79, 123);
             Carte3.TabIndex = 11;
@@ -169,7 +170,7 @@
             // Carte4
             // 
             Carte4.Carte = null;
-            Carte4.Location = new Point(343, 518);
+            Carte4.Location = new Point(327, 548);
             Carte4.Name = "Carte4";
             Carte4.Size = new Size(79, 123);
             Carte4.TabIndex = 12;
@@ -178,7 +179,7 @@
             // Carte5
             // 
             Carte5.Carte = null;
-            Carte5.Location = new Point(428, 518);
+            Carte5.Location = new Point(442, 548);
             Carte5.Name = "Carte5";
             Carte5.Size = new Size(79, 123);
             Carte5.TabIndex = 13;
@@ -187,7 +188,7 @@
             // Carte6
             // 
             Carte6.Carte = null;
-            Carte6.Location = new Point(513, 518);
+            Carte6.Location = new Point(561, 548);
             Carte6.Name = "Carte6";
             Carte6.Size = new Size(79, 123);
             Carte6.TabIndex = 14;
@@ -195,7 +196,7 @@
             // 
             // ButtonSplit
             // 
-            ButtonSplit.Location = new Point(372, 753);
+            ButtonSplit.Location = new Point(456, 798);
             ButtonSplit.Name = "ButtonSplit";
             ButtonSplit.Size = new Size(79, 23);
             ButtonSplit.TabIndex = 15;
@@ -208,7 +209,7 @@
             ButtonStand.BackColor = Color.Transparent;
             ButtonStand.Enabled = false;
             ButtonStand.FlatStyle = FlatStyle.Flat;
-            ButtonStand.Location = new Point(218, 753);
+            ButtonStand.Location = new Point(258, 798);
             ButtonStand.Name = "ButtonStand";
             ButtonStand.Size = new Size(79, 23);
             ButtonStand.TabIndex = 16;
@@ -218,7 +219,7 @@
             // 
             // ButtonDouble
             // 
-            ButtonDouble.Location = new Point(457, 753);
+            ButtonDouble.Location = new Point(551, 798);
             ButtonDouble.Name = "ButtonDouble";
             ButtonDouble.Size = new Size(78, 23);
             ButtonDouble.TabIndex = 17;
@@ -228,7 +229,7 @@
             // 
             // ButtonSurrender
             // 
-            ButtonSurrender.Location = new Point(551, 753);
+            ButtonSurrender.Location = new Point(647, 798);
             ButtonSurrender.Name = "ButtonSurrender";
             ButtonSurrender.Size = new Size(75, 23);
             ButtonSurrender.TabIndex = 18;
@@ -264,7 +265,7 @@
             // 
             button_jeton_1.BackgroundImage = BlackJackControl.Resources.jeton_1_euro;
             button_jeton_1.BackgroundImageLayout = ImageLayout.Stretch;
-            button_jeton_1.Location = new Point(12, 447);
+            button_jeton_1.Location = new Point(54, 500);
             button_jeton_1.Name = "button_jeton_1";
             button_jeton_1.Size = new Size(54, 56);
             button_jeton_1.TabIndex = 23;
@@ -275,7 +276,7 @@
             // 
             button_jeton_5.BackgroundImage = BlackJackControl.Resources.jeton_5_euros;
             button_jeton_5.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_5.Location = new Point(12, 385);
+            button_jeton_5.Location = new Point(53, 429);
             button_jeton_5.Name = "button_jeton_5";
             button_jeton_5.Size = new Size(55, 56);
             button_jeton_5.TabIndex = 24;
@@ -286,7 +287,7 @@
             // 
             button_jeton_10.BackgroundImage = BlackJackControl.Resources.jeton_10_euros;
             button_jeton_10.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_10.Location = new Point(12, 325);
+            button_jeton_10.Location = new Point(54, 360);
             button_jeton_10.Name = "button_jeton_10";
             button_jeton_10.Size = new Size(54, 56);
             button_jeton_10.TabIndex = 25;
@@ -297,7 +298,7 @@
             // 
             button_jeton_25.BackgroundImage = BlackJackControl.Resources.jeton_25_euros;
             button_jeton_25.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_25.Location = new Point(12, 263);
+            button_jeton_25.Location = new Point(54, 296);
             button_jeton_25.Name = "button_jeton_25";
             button_jeton_25.Size = new Size(54, 56);
             button_jeton_25.TabIndex = 26;
@@ -306,7 +307,7 @@
             // 
             // soldes
             // 
-            soldes.Location = new Point(777, 343);
+            soldes.Location = new Point(966, 393);
             soldes.Name = "soldes";
             soldes.Size = new Size(56, 23);
             soldes.TabIndex = 27;
@@ -315,7 +316,7 @@
             // 
             // Mise
             // 
-            Mise.Location = new Point(777, 314);
+            Mise.Location = new Point(966, 360);
             Mise.Name = "Mise";
             Mise.Size = new Size(56, 23);
             Mise.TabIndex = 28;
@@ -324,7 +325,7 @@
             // 
             // Mise1
             // 
-            Mise1.Location = new Point(719, 314);
+            Mise1.Location = new Point(908, 360);
             Mise1.Name = "Mise1";
             Mise1.Size = new Size(52, 23);
             Mise1.TabIndex = 29;
@@ -332,7 +333,7 @@
             // 
             // Soldes1
             // 
-            Soldes1.Location = new Point(719, 343);
+            Soldes1.Location = new Point(908, 393);
             Soldes1.Name = "Soldes1";
             Soldes1.Size = new Size(52, 23);
             Soldes1.TabIndex = 30;
@@ -341,7 +342,7 @@
             // Carte7
             // 
             Carte7.Carte = null;
-            Carte7.Location = new Point(296, 576);
+            Carte7.Location = new Point(676, 548);
             Carte7.Name = "Carte7";
             Carte7.Size = new Size(79, 123);
             Carte7.TabIndex = 31;
@@ -350,7 +351,7 @@
             // Carte8
             // 
             Carte8.Carte = null;
-            Carte8.Location = new Point(381, 576);
+            Carte8.Location = new Point(788, 548);
             Carte8.Name = "Carte8";
             Carte8.Size = new Size(79, 123);
             Carte8.TabIndex = 32;
@@ -359,7 +360,7 @@
             // Carte9
             // 
             Carte9.Carte = null;
-            Carte9.Location = new Point(466, 576);
+            Carte9.Location = new Point(273, 609);
             Carte9.Name = "Carte9";
             Carte9.Size = new Size(79, 123);
             Carte9.TabIndex = 33;
@@ -368,7 +369,7 @@
             // Carte10
             // 
             Carte10.Carte = null;
-            Carte10.Location = new Point(551, 576);
+            Carte10.Location = new Point(372, 609);
             Carte10.Name = "Carte10";
             Carte10.Size = new Size(79, 123);
             Carte10.TabIndex = 34;
@@ -376,7 +377,7 @@
             // 
             // textboxJoueur
             // 
-            textboxJoueur.Location = new Point(258, 447);
+            textboxJoueur.Location = new Point(258, 462);
             textboxJoueur.Name = "textboxJoueur";
             textboxJoueur.Size = new Size(117, 23);
             textboxJoueur.TabIndex = 35;
@@ -385,7 +386,7 @@
             // 
             // button_miser
             // 
-            button_miser.Location = new Point(12, 518);
+            button_miser.Location = new Point(53, 582);
             button_miser.Name = "button_miser";
             button_miser.Size = new Size(55, 23);
             button_miser.TabIndex = 36;
@@ -396,7 +397,7 @@
             // CarteCroupier7
             // 
             CarteCroupier7.Carte = null;
-            CarteCroupier7.Location = new Point(296, 50);
+            CarteCroupier7.Location = new Point(695, 66);
             CarteCroupier7.Name = "CarteCroupier7";
             CarteCroupier7.Size = new Size(79, 123);
             CarteCroupier7.TabIndex = 37;
@@ -404,7 +405,7 @@
             // CarteCroupier8
             // 
             CarteCroupier8.Carte = null;
-            CarteCroupier8.Location = new Point(381, 50);
+            CarteCroupier8.Location = new Point(716, 12);
             CarteCroupier8.Name = "CarteCroupier8";
             CarteCroupier8.Size = new Size(79, 123);
             CarteCroupier8.TabIndex = 38;
@@ -412,7 +413,7 @@
             // CarteCroupier9
             // 
             CarteCroupier9.Carte = null;
-            CarteCroupier9.Location = new Point(466, 50);
+            CarteCroupier9.Location = new Point(801, 66);
             CarteCroupier9.Name = "CarteCroupier9";
             CarteCroupier9.Size = new Size(79, 123);
             CarteCroupier9.TabIndex = 39;
@@ -420,14 +421,14 @@
             // CarteCroupier10
             // 
             CarteCroupier10.Carte = null;
-            CarteCroupier10.Location = new Point(551, 50);
+            CarteCroupier10.Location = new Point(824, 12);
             CarteCroupier10.Name = "CarteCroupier10";
             CarteCroupier10.Size = new Size(79, 123);
             CarteCroupier10.TabIndex = 40;
             // 
             // textboxCroupier
             // 
-            textboxCroupier.Location = new Point(258, 296);
+            textboxCroupier.Location = new Point(858, 236);
             textboxCroupier.Name = "textboxCroupier";
             textboxCroupier.Size = new Size(117, 23);
             textboxCroupier.TabIndex = 41;
@@ -438,7 +439,9 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Green;
-            ClientSize = new Size(844, 819);
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1080, 876);
             Controls.Add(textboxCroupier);
             Controls.Add(CarteCroupier10);
             Controls.Add(CarteCroupier9);
@@ -481,6 +484,7 @@
             Controls.Add(button_jeton_1);
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
+            Load += TableDeBlackJack_Load;
             ResumeLayout(false);
             PerformLayout();
         }
