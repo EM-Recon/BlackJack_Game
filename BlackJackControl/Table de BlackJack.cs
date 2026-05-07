@@ -273,7 +273,7 @@ namespace BlackJack
             ButtonHit.BackColor = Color.White;
             ButtonHit.FlatStyle = FlatStyle.Flat;
             ButtonHit.ForeColor = Color.Red;
-            ButtonHit.Text = "...";
+            
 
 
             // SPLIT
@@ -281,22 +281,21 @@ namespace BlackJack
             ButtonSplit.BackColor = Color.White;
             ButtonSplit.FlatStyle = FlatStyle.Flat;
             ButtonSplit.ForeColor = Color.Red;
-            ButtonSplit.Text = "...";
+            
 
             // DOUBLE
             ButtonDouble.Enabled = false;
             ButtonDouble.BackColor = Color.White;
             ButtonDouble.FlatStyle = FlatStyle.Flat;
             ButtonDouble.ForeColor = Color.Red;
-            ButtonDouble.Text = "...";
+            
 
             // SURRENDER
 
             ButtonSurrender.Enabled = false;
-            ButtonSurrender.BackColor = Color.White;
-            ButtonSurrender.FlatStyle = FlatStyle.Flat;
-            ButtonSurrender.ForeColor = Color.Red;
-            ButtonSurrender.Text = "...";
+            ButtonSurrender.Visible = false;
+
+
 
 
 
