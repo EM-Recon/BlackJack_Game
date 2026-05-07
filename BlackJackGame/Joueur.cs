@@ -26,11 +26,13 @@
 
             foreach (var carte in Main)
             {
-                total += carte.ValeurBlackjack;
+                if (carte != null)
+                {
+                    total += carte.ValeurBlackjack;
 
-                if (carte.Valeur == 14) // As
-                    nbAs++;
-            }
+                    if (carte.Valeur == 14) // As
+                        nbAs++;
+                }
 
             // Ajustement des As si on dépasse 21
             while (total > 21 && nbAs > 0)
@@ -39,6 +41,22 @@
                 nbAs--;
             }
             Score = total;
+        }
+    }
+                // Ajustement des As si on dépasse 21
+                while (total > 21 && nbAs > 0)
+                {
+                    total -= 10; // un As passe de 11 à 1
+                    nbAs--;
+                }
+
+                Score = total;
+            }
+        }
+            public void ViderMain()
+        {
+            Main.Clear();
+            Score = 0;
         }
     }
 }

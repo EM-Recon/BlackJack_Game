@@ -8,7 +8,8 @@ namespace BlackJack
             this.MaximizeBox = false;
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.Width = 800;
-            this.Height = 490;
+            this.Height = 500;
+            
             this.StartPosition = FormStartPosition.CenterScreen;
         }
 

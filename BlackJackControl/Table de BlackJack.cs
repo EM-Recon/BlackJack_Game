@@ -54,6 +54,20 @@ namespace BlackJack
 
             TirerCarte();
 
+            if (nbCartesTirees == 0)
+            {
+                textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
+                return;
+            }
+            if (nbCartesTirees == 2)
+            {
+                joueur1.AjouterCarte(Carte3.Carte);
+                textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
+                return;
+            }
+
 
         }
         private void TirerCarte()
@@ -84,6 +98,7 @@ namespace BlackJack
 
                 nbCartesTirees = 2;
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
 
             }
@@ -99,6 +114,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte3.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
 
@@ -111,6 +127,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte4.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
 
@@ -123,6 +140,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte5.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
 
@@ -135,6 +153,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte6.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 6)
@@ -146,6 +165,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte7.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 7)
@@ -157,6 +177,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte8.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 8)
@@ -168,6 +189,7 @@ namespace BlackJack
                 nbCartesTirees++;
                 joueur1.AjouterCarte(Carte9.Carte);
                 textboxJoueur.Text = joueur1.Score.ToString();
+                verifierDefaite();
                 return;
             }
             if (nbCartesTirees == 9)
@@ -555,8 +577,22 @@ namespace BlackJack
         {
             if (joueur1.Score > 21)
             {
-                MessageBox.Show("Vous avez perdu votre score est de" + joueur1.Score + "supérieur à 21");
-                ResetToInitialState();
+                MessageBox.Show("Vous avez perdu votre score est de " + joueur1.Score + " c'est supérieur à 21");
+                maMise = 0;
+                MettreAJourAffichage();
+                ButtonHit.Visible = false;
+                ButtonStand.Visible = false;
+                ButtonSplit.Visible = false;
+                ButtonDouble.Visible = false;
+                ButtonSurrender.Visible = false;
+
+                button_jeton_1.Visible = true;
+                button_jeton_5.Visible = true;
+                button_jeton_10.Visible = true;
+                button_jeton_25.Visible = true;
+                button_miser.Visible = true;
+
+                nbCartesTirees = 0;
 
             }
         }
