@@ -85,7 +85,7 @@ namespace BlackJack
 
                 nbCartesTirees = 2;
                 textboxJoueur.Text = joueur1.Score.ToString();
-                
+
                 return;
 
             }
@@ -176,7 +176,7 @@ namespace BlackJack
                 return;
             }
         }
-
+        int nbCartesTireesCroupier = 0;
         private void TirerCarteCroupier()
         {
 
@@ -531,10 +531,6 @@ namespace BlackJack
                 button_jeton_25.Visible = false;
                 button_miser.Visible = false;
 
-
-
-
-
             }
             else
             {
@@ -568,6 +564,8 @@ namespace BlackJack
                 button_miser.Visible = true;
 
                 nbCartesTirees = 0;
+                joueur1.Main.Clear();
+                croupier.Main.Clear();
 
             }
         }
@@ -627,10 +625,49 @@ namespace BlackJack
 
         private void CarteCroupier2_Load(object sender, EventArgs e)
         {
-
+            CarteCroupier2.Hide();
         }
 
         private void CarteCroupier3_Load(object sender, EventArgs e)
+        {
+            CarteCroupier3.Hide();
+        }
+
+        private void CarteCroupier4_Load(object sender, EventArgs e)
+        {
+            CarteCroupier4.Hide();
+        }
+
+        private void CarteCroupier5_Load(object sender, EventArgs e)
+        {
+            CarteCroupier5.Hide();
+        }
+
+        private void CarteCroupier6_Load(object sender, EventArgs e)
+        {
+            CarteCroupier6.Hide();
+        }
+        private void CarteCroupier7_Load(object sender, EventArgs e)
+        {
+            CarteCroupier7.Hide();
+        }
+
+        private void CarteCroupier8_Load(object sender, EventArgs e)
+        {
+            CarteCroupier8.Hide();
+        }
+
+        private void CarteCroupier9_Load(object sender, EventArgs e)
+        {
+            CarteCroupier9.Hide();
+        }
+
+        private void CarteCroupier10_Load(object sender, EventArgs e)
+        {
+            CarteCroupier10.Hide();
+        }
+
+        private void TableDeBlackJack_Load(object sender, EventArgs e)
         {
 
         }
