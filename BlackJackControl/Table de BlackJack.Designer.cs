@@ -63,10 +63,10 @@
             Carte10 = new BlackJackControl.CarteControl();
             textboxJoueur = new TextBox();
             button_miser = new Button();
-            carteControl4 = new BlackJackControl.CarteControl();
-            carteControl5 = new BlackJackControl.CarteControl();
-            carteControl6 = new BlackJackControl.CarteControl();
-            carteControl7 = new BlackJackControl.CarteControl();
+            CarteCroupier7 = new BlackJackControl.CarteControl();
+            CarteCroupier8 = new BlackJackControl.CarteControl();
+            CarteCroupier9 = new BlackJackControl.CarteControl();
+            CarteCroupier10 = new BlackJackControl.CarteControl();
             textboxCroupier = new TextBox();
             SuspendLayout();
             // 
@@ -393,37 +393,37 @@
             button_miser.UseVisualStyleBackColor = true;
             button_miser.Click += button1_Click_3;
             // 
-            // carteControl4
+            // CarteCroupier7
             // 
-            carteControl4.Carte = null;
-            carteControl4.Location = new Point(296, 50);
-            carteControl4.Name = "carteControl4";
-            carteControl4.Size = new Size(79, 123);
-            carteControl4.TabIndex = 37;
+            CarteCroupier7.Carte = null;
+            CarteCroupier7.Location = new Point(296, 50);
+            CarteCroupier7.Name = "CarteCroupier7";
+            CarteCroupier7.Size = new Size(79, 123);
+            CarteCroupier7.TabIndex = 37;
             // 
-            // carteControl5
+            // CarteCroupier8
             // 
-            carteControl5.Carte = null;
-            carteControl5.Location = new Point(381, 50);
-            carteControl5.Name = "carteControl5";
-            carteControl5.Size = new Size(79, 123);
-            carteControl5.TabIndex = 38;
+            CarteCroupier8.Carte = null;
+            CarteCroupier8.Location = new Point(381, 50);
+            CarteCroupier8.Name = "CarteCroupier8";
+            CarteCroupier8.Size = new Size(79, 123);
+            CarteCroupier8.TabIndex = 38;
             // 
-            // carteControl6
+            // CarteCroupier9
             // 
-            carteControl6.Carte = null;
-            carteControl6.Location = new Point(466, 50);
-            carteControl6.Name = "carteControl6";
-            carteControl6.Size = new Size(79, 123);
-            carteControl6.TabIndex = 39;
+            CarteCroupier9.Carte = null;
+            CarteCroupier9.Location = new Point(466, 50);
+            CarteCroupier9.Name = "CarteCroupier9";
+            CarteCroupier9.Size = new Size(79, 123);
+            CarteCroupier9.TabIndex = 39;
             // 
-            // carteControl7
+            // CarteCroupier10
             // 
-            carteControl7.Carte = null;
-            carteControl7.Location = new Point(551, 50);
-            carteControl7.Name = "carteControl7";
-            carteControl7.Size = new Size(79, 123);
-            carteControl7.TabIndex = 40;
+            CarteCroupier10.Carte = null;
+            CarteCroupier10.Location = new Point(551, 50);
+            CarteCroupier10.Name = "CarteCroupier10";
+            CarteCroupier10.Size = new Size(79, 123);
+            CarteCroupier10.TabIndex = 40;
             // 
             // textboxCroupier
             // 
@@ -440,10 +440,10 @@
             BackColor = Color.Green;
             ClientSize = new Size(844, 819);
             Controls.Add(textboxCroupier);
-            Controls.Add(carteControl7);
-            Controls.Add(carteControl6);
-            Controls.Add(carteControl5);
-            Controls.Add(carteControl4);
+            Controls.Add(CarteCroupier10);
+            Controls.Add(CarteCroupier9);
+            Controls.Add(CarteCroupier8);
+            Controls.Add(CarteCroupier7);
             Controls.Add(button_miser);
             Controls.Add(textboxJoueur);
             Controls.Add(Carte10);
@@ -524,10 +524,10 @@
         int monArgent = 300;
         int maMise = 0;
         private Button button_miser;
-        private BlackJackControl.CarteControl carteControl4;
-        private BlackJackControl.CarteControl carteControl5;
-        private BlackJackControl.CarteControl carteControl6;
-        private BlackJackControl.CarteControl carteControl7;
+        private BlackJackControl.CarteControl CarteCroupier7;
+        private BlackJackControl.CarteControl CarteCroupier8;
+        private BlackJackControl.CarteControl CarteCroupier9;
+        private BlackJackControl.CarteControl CarteCroupier10;
         private TextBox textboxCroupier;
     }
    
