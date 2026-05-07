@@ -5,6 +5,11 @@ namespace BlackJack
         public Form1()
         {
             InitializeComponent();
+            this.MaximizeBox = false;
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.Width = 800;
+            this.Height = 490;
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         public TableDeBlackJack TableDeBlackJack { get; private set; }
