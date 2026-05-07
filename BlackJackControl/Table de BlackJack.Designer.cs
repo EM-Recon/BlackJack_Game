@@ -264,44 +264,47 @@
             // 
             // button_jeton_1
             // 
-            button_jeton_1.BackgroundImage = BlackJackControl.Resources.jeton_1_euro;
+            button_jeton_1.BackColor = Color.Transparent;
+            button_jeton_1.BackgroundImage = (Image)resources.GetObject("button_jeton_1.BackgroundImage");
             button_jeton_1.BackgroundImageLayout = ImageLayout.Stretch;
-            button_jeton_1.Location = new Point(54, 500);
+            button_jeton_1.ForeColor = SystemColors.InfoText;
+            button_jeton_1.Location = new Point(39, 491);
             button_jeton_1.Name = "button_jeton_1";
-            button_jeton_1.Size = new Size(54, 56);
+            button_jeton_1.Size = new Size(79, 69);
             button_jeton_1.TabIndex = 23;
-            button_jeton_1.UseVisualStyleBackColor = true;
+            button_jeton_1.UseVisualStyleBackColor = false;
             button_jeton_1.Click += button_jeton_1_Click;
             // 
             // button_jeton_5
             // 
-            button_jeton_5.BackgroundImage = BlackJackControl.Resources.jeton_5_euros;
+            button_jeton_5.BackColor = Color.Transparent;
+            button_jeton_5.BackgroundImage = (Image)resources.GetObject("button_jeton_5.BackgroundImage");
             button_jeton_5.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_5.Location = new Point(53, 429);
+            button_jeton_5.Location = new Point(39, 422);
             button_jeton_5.Name = "button_jeton_5";
-            button_jeton_5.Size = new Size(55, 56);
+            button_jeton_5.Size = new Size(79, 69);
             button_jeton_5.TabIndex = 24;
-            button_jeton_5.UseVisualStyleBackColor = true;
+            button_jeton_5.UseVisualStyleBackColor = false;
             button_jeton_5.Click += button_jeton_5_Click;
             // 
             // button_jeton_10
             // 
-            button_jeton_10.BackgroundImage = BlackJackControl.Resources.jeton_10_euros;
+            button_jeton_10.BackgroundImage = (Image)resources.GetObject("button_jeton_10.BackgroundImage");
             button_jeton_10.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_10.Location = new Point(54, 360);
+            button_jeton_10.Location = new Point(39, 360);
             button_jeton_10.Name = "button_jeton_10";
-            button_jeton_10.Size = new Size(54, 56);
+            button_jeton_10.Size = new Size(79, 69);
             button_jeton_10.TabIndex = 25;
             button_jeton_10.UseVisualStyleBackColor = true;
             button_jeton_10.Click += button_jeton_10_Click;
             // 
             // button_jeton_25
             // 
-            button_jeton_25.BackgroundImage = BlackJackControl.Resources.jeton_25_euros;
+            button_jeton_25.BackgroundImage = (Image)resources.GetObject("button_jeton_25.BackgroundImage");
             button_jeton_25.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_25.Location = new Point(54, 296);
+            button_jeton_25.Location = new Point(39, 296);
             button_jeton_25.Name = "button_jeton_25";
-            button_jeton_25.Size = new Size(54, 56);
+            button_jeton_25.Size = new Size(79, 69);
             button_jeton_25.TabIndex = 26;
             button_jeton_25.UseVisualStyleBackColor = true;
             button_jeton_25.Click += button_jeton_25_Click;
@@ -483,6 +486,7 @@
             Controls.Add(button_jeton_10);
             Controls.Add(button_jeton_5);
             Controls.Add(button_jeton_1);
+            ForeColor = SystemColors.WindowText;
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
             Load += TableDeBlackJack_Load;
