@@ -123,6 +123,7 @@
             CarteCroupier2.Name = "CarteCroupier2";
             CarteCroupier2.Size = new Size(79, 123);
             CarteCroupier2.TabIndex = 6;
+            CarteCroupier2.Load += CarteCroupier2_Load;
             // 
             // CarteCroupier3
             // 
@@ -223,6 +224,7 @@
             ButtonDouble.TabIndex = 17;
             ButtonDouble.Text = "Double";
             ButtonDouble.UseVisualStyleBackColor = true;
+            ButtonDouble.Click += ButtonDouble_Click;
             // 
             // ButtonSurrender
             // 
