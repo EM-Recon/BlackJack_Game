@@ -65,11 +65,11 @@ namespace BlackJack
 
                 Carte1.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte1.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
                 CarteCroupier1.Carte = TirerCarteAleatoire();
                 Carte2.Carte = TirerCarteAleatoire();
                 joueur1.AjouterCarte(Carte2.Carte);
-                textBox1.Text = joueur1.Score.ToString();
+                textboxJoueur.Text = joueur1.Score.ToString();
 
                 Carte2.ShowFace();
                 CarteCroupier1.ShowFace();
