@@ -266,6 +266,7 @@ namespace BlackJack
         {
 
             Cursor.Current = Cursors.Hand;
+            TirerCarteCroupier();
 
             // HIT
             ButtonHit.Enabled = false;
@@ -296,6 +297,8 @@ namespace BlackJack
             ButtonSurrender.FlatStyle = FlatStyle.Flat;
             ButtonSurrender.ForeColor = Color.Red;
             ButtonSurrender.Text = "...";
+
+
 
         }
 
