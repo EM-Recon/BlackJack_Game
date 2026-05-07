@@ -30,8 +30,8 @@ namespace BlackJack.BlackJackGame
                     11 => "Valet",
                     12 => "Dame",
                     13 => "Roi",
-                    14 => "As",
-                    _ => "Inconnu"
+                    1 => "As"
+                    
                 };
             }
         }
@@ -47,7 +47,7 @@ namespace BlackJack.BlackJackGame
                 if (valeur >= 11 && valeur <= 13)
                     return 10;
 
-                if (valeur == 14) // As
+                if (valeur == 1) // As
                     return 11;
 
                 return 0;

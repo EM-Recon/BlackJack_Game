@@ -30,7 +30,7 @@
                 {
                     total += carte.ValeurBlackjack;
 
-                    if (carte.Valeur == 14) // As
+                    if (carte.Valeur == 1) // As
                         nbAs++;
                 }
 
