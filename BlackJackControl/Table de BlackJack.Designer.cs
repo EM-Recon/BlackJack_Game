@@ -56,8 +56,6 @@
             button_jeton_25 = new Button();
             soldes = new TextBox();
             Mise = new TextBox();
-            Mise1 = new TextBox();
-            Soldes1 = new TextBox();
             Carte7 = new BlackJackControl.CarteControl();
             Carte8 = new BlackJackControl.CarteControl();
             Carte9 = new BlackJackControl.CarteControl();
@@ -69,6 +67,10 @@
             CarteCroupier9 = new BlackJackControl.CarteControl();
             CarteCroupier10 = new BlackJackControl.CarteControl();
             textboxCroupier = new TextBox();
+            pictureBox1 = new PictureBox();
+            pictureBox2 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // Exit
@@ -331,37 +333,27 @@
             // 
             // soldes
             // 
-            soldes.Location = new Point(966, 393);
+            soldes.BackColor = Color.DarkGreen;
+            soldes.BorderStyle = BorderStyle.None;
+            soldes.ForeColor = SystemColors.Window;
+            soldes.Location = new Point(955, 419);
             soldes.Name = "soldes";
-            soldes.Size = new Size(56, 23);
+            soldes.Size = new Size(97, 16);
             soldes.TabIndex = 27;
             soldes.Text = "300";
             soldes.TextChanged += soldes_TextChanged;
             // 
             // Mise
             // 
-            Mise.Location = new Point(966, 360);
+            Mise.BackColor = Color.DarkGreen;
+            Mise.BorderStyle = BorderStyle.None;
+            Mise.ForeColor = Color.White;
+            Mise.Location = new Point(955, 387);
             Mise.Name = "Mise";
-            Mise.Size = new Size(56, 23);
+            Mise.Size = new Size(97, 16);
             Mise.TabIndex = 28;
             Mise.Text = "Mise";
             Mise.TextChanged += Mise_TextChanged;
-            // 
-            // Mise1
-            // 
-            Mise1.Location = new Point(908, 360);
-            Mise1.Name = "Mise1";
-            Mise1.Size = new Size(52, 23);
-            Mise1.TabIndex = 29;
-            Mise1.Text = "Mise :";
-            // 
-            // Soldes1
-            // 
-            Soldes1.Location = new Point(908, 393);
-            Soldes1.Name = "Soldes1";
-            Soldes1.Size = new Size(52, 23);
-            Soldes1.TabIndex = 30;
-            Soldes1.Text = "Soldes :";
             // 
             // Carte7
             // 
@@ -465,6 +457,31 @@
             textboxCroupier.TabIndex = 41;
             textboxCroupier.Visible = false;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
+            pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
+            pictureBox1.Location = new Point(1149, 436);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(203, 174);
+            pictureBox1.TabIndex = 42;
+            pictureBox1.TabStop = false;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.BackgroundImage = (Image)resources.GetObject("pictureBox2.BackgroundImage");
+            pictureBox2.BackgroundImageLayout = ImageLayout.Zoom;
+            pictureBox2.Enabled = false;
+            pictureBox2.InitialImage = (Image)resources.GetObject("pictureBox2.InitialImage");
+            pictureBox2.Location = new Point(871, 341);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(211, 150);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 43;
+            pictureBox2.TabStop = false;
+            // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -473,6 +490,7 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1080, 876);
+            Controls.Add(pictureBox1);
             Controls.Add(textboxCroupier);
             Controls.Add(CarteCroupier10);
             Controls.Add(CarteCroupier9);
@@ -484,8 +502,6 @@
             Controls.Add(Carte9);
             Controls.Add(Carte8);
             Controls.Add(Carte7);
-            Controls.Add(Soldes1);
-            Controls.Add(Mise1);
             Controls.Add(Mise);
             Controls.Add(soldes);
             Controls.Add(carteControl3);
@@ -513,10 +529,13 @@
             Controls.Add(button_jeton_10);
             Controls.Add(button_jeton_5);
             Controls.Add(button_jeton_1);
+            Controls.Add(pictureBox2);
             ForeColor = SystemColors.WindowText;
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
             Load += TableDeBlackJack_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -550,8 +569,6 @@
         private BlackJackControl.CarteControl carteControl1;
         private BlackJackControl.CarteControl carteControl2;
         private BlackJackControl.CarteControl carteControl3;
-        private TextBox Mise1;
-        private TextBox Soldes1;
         private BlackJackControl.CarteControl Carte7;
         private BlackJackControl.CarteControl Carte8;
         private BlackJackControl.CarteControl Carte9;
@@ -565,6 +582,8 @@
         private BlackJackControl.CarteControl CarteCroupier9;
         private BlackJackControl.CarteControl CarteCroupier10;
         private TextBox textboxCroupier;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox2;
     }
    
     }
