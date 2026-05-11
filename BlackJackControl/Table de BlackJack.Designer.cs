@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TableDeBlackJack));
             Exit = new Button();
             ButtonHit = new Button();
@@ -67,10 +68,10 @@
             CarteCroupier9 = new BlackJackControl.CarteControl();
             CarteCroupier10 = new BlackJackControl.CarteControl();
             textboxCroupier = new TextBox();
-            pictureBox1 = new PictureBox();
             pictureBox2 = new PictureBox();
             button_croix = new Button();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            button_all_in = new Button();
+            timer1 = new System.Windows.Forms.Timer(components);
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
@@ -407,7 +408,7 @@
             button_miser.BackgroundImage = (Image)resources.GetObject("button_miser.BackgroundImage");
             button_miser.BackgroundImageLayout = ImageLayout.Zoom;
             button_miser.FlatStyle = FlatStyle.Popup;
-            button_miser.Location = new Point(29, 575);
+            button_miser.Location = new Point(29, 613);
             button_miser.Name = "button_miser";
             button_miser.Size = new Size(98, 51);
             button_miser.TabIndex = 36;
@@ -458,17 +459,6 @@
             textboxCroupier.TabIndex = 41;
             textboxCroupier.Visible = false;
             // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.BackgroundImage = (Image)resources.GetObject("pictureBox1.BackgroundImage");
-            pictureBox1.BackgroundImageLayout = ImageLayout.Stretch;
-            pictureBox1.Location = new Point(1149, 436);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(203, 174);
-            pictureBox1.TabIndex = 42;
-            pictureBox1.TabStop = false;
-            // 
             // pictureBox2
             // 
             pictureBox2.BackColor = Color.Transparent;
@@ -490,12 +480,25 @@
             button_croix.BackgroundImage = (Image)resources.GetObject("button_croix.BackgroundImage");
             button_croix.BackgroundImageLayout = ImageLayout.Zoom;
             button_croix.FlatStyle = FlatStyle.Popup;
-            button_croix.Location = new Point(55, 644);
+            button_croix.Location = new Point(55, 670);
             button_croix.Name = "button_croix";
             button_croix.Size = new Size(53, 50);
             button_croix.TabIndex = 44;
             button_croix.UseVisualStyleBackColor = false;
             button_croix.Click += button1_Click_4;
+            // 
+            // button_all_in
+            // 
+            button_all_in.BackColor = Color.Transparent;
+            button_all_in.BackgroundImage = (Image)resources.GetObject("button_all_in.BackgroundImage");
+            button_all_in.BackgroundImageLayout = ImageLayout.Zoom;
+            button_all_in.FlatStyle = FlatStyle.Popup;
+            button_all_in.Location = new Point(29, 563);
+            button_all_in.Name = "button_all_in";
+            button_all_in.Size = new Size(98, 44);
+            button_all_in.TabIndex = 45;
+            button_all_in.UseVisualStyleBackColor = false;
+            button_all_in.Click += button_all_in_Click;
             // 
             // TableDeBlackJack
             // 
@@ -505,8 +508,8 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1080, 876);
+            Controls.Add(button_all_in);
             Controls.Add(button_croix);
-            Controls.Add(pictureBox1);
             Controls.Add(textboxCroupier);
             Controls.Add(CarteCroupier10);
             Controls.Add(CarteCroupier9);
@@ -550,7 +553,6 @@
             Name = "TableDeBlackJack";
             Text = "Table de Blackjack";
             Load += TableDeBlackJack_Load;
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -598,9 +600,10 @@
         private BlackJackControl.CarteControl CarteCroupier9;
         private BlackJackControl.CarteControl CarteCroupier10;
         private TextBox textboxCroupier;
-        private PictureBox pictureBox1;
         private PictureBox pictureBox2;
         private Button button_croix;
+        private Button button_all_in;
+        private System.Windows.Forms.Timer timer1;
     }
    
     }

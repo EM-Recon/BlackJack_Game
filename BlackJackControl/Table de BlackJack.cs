@@ -550,12 +550,12 @@ namespace BlackJack
 
         private void button1_Click_3(object sender, EventArgs e)
         {
-            
 
-                // On cache aussi le bouton Miser et les jetons
-                button_miser.Visible = false;
-                button_jeton_1.Visible = false;
-                if (maMise > 0)
+
+            // On cache aussi le bouton Miser et les jetons
+            button_miser.Visible = false;
+            button_jeton_1.Visible = false;
+            if (maMise > 0)
             {
                 ButtonHit.Visible = true;
                 ButtonStand.Visible = true;
@@ -567,6 +567,7 @@ namespace BlackJack
                 button_jeton_5.Visible = false;
                 button_jeton_10.Visible = false;
                 button_jeton_25.Visible = false;
+                button_all_in.Visible = false;
                 button_croix.Visible = false;
                 button_miser.Visible = false;
 
@@ -591,6 +592,7 @@ namespace BlackJack
             button_jeton_5.Visible = true;
             button_jeton_10.Visible = true;
             button_jeton_25.Visible = true;
+            button_all_in.Visible = true;
             button_croix.Visible = true;
             button_miser.Visible = true;
 
@@ -788,6 +790,21 @@ namespace BlackJack
             monArgent = monArgent + maMise;
             maMise = 0;
             MettreAJourAffichage();
+        }
+
+        private void button_all_in_Click(object sender, EventArgs e)
+        {
+            if (monArgent > 0)
+            {
+                maMise += monArgent;
+                monArgent = 0;
+                MettreAJourAffichage();
+
+            }
+            else
+            {
+                MessageBox.Show("Vous n'avez plus d'argent pour ALL IN !");
+            }
         }
     }
 }
