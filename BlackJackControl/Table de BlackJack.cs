@@ -434,6 +434,8 @@ namespace BlackJack
         private void ButtonSurrender_Click(object sender, EventArgs e)
         {
             ResetToInitialState();
+            MettreAJourAffichage();
+            ResetToInitialState();
         }
 
         private void button_jeton_1_Click(object sender, EventArgs e)
