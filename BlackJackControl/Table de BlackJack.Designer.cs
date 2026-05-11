@@ -69,6 +69,7 @@
             textboxCroupier = new TextBox();
             pictureBox1 = new PictureBox();
             pictureBox2 = new PictureBox();
+            button_croix = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
@@ -406,9 +407,9 @@
             button_miser.BackgroundImage = (Image)resources.GetObject("button_miser.BackgroundImage");
             button_miser.BackgroundImageLayout = ImageLayout.Zoom;
             button_miser.FlatStyle = FlatStyle.Popup;
-            button_miser.Location = new Point(29, 583);
+            button_miser.Location = new Point(29, 575);
             button_miser.Name = "button_miser";
-            button_miser.Size = new Size(104, 51);
+            button_miser.Size = new Size(98, 51);
             button_miser.TabIndex = 36;
             button_miser.UseVisualStyleBackColor = false;
             button_miser.Click += button1_Click_3;
@@ -483,6 +484,19 @@
             pictureBox2.TabStop = false;
             pictureBox2.Click += pictureBox2_Click;
             // 
+            // button_croix
+            // 
+            button_croix.BackColor = Color.Transparent;
+            button_croix.BackgroundImage = (Image)resources.GetObject("button_croix.BackgroundImage");
+            button_croix.BackgroundImageLayout = ImageLayout.Zoom;
+            button_croix.FlatStyle = FlatStyle.Popup;
+            button_croix.Location = new Point(55, 644);
+            button_croix.Name = "button_croix";
+            button_croix.Size = new Size(53, 50);
+            button_croix.TabIndex = 44;
+            button_croix.UseVisualStyleBackColor = false;
+            button_croix.Click += button1_Click_4;
+            // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -491,6 +505,7 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1080, 876);
+            Controls.Add(button_croix);
             Controls.Add(pictureBox1);
             Controls.Add(textboxCroupier);
             Controls.Add(CarteCroupier10);
@@ -585,6 +600,7 @@
         private TextBox textboxCroupier;
         private PictureBox pictureBox1;
         private PictureBox pictureBox2;
+        private Button button_croix;
     }
    
     }
