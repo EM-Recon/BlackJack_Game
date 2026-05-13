@@ -9,8 +9,13 @@ Le joueur affronte le croupier dans une partie de Blackjack classique.
 Le but est simple : atteindre 21 sans dépasser, et faire un meilleur score que le croupier.
 Le jeu inclut :
 -Distribution aléatoire des cartes
+
 -Gestion de la valeur de l’As (1 ou 11)
+
 -Choix du joueur : Hit (tirer) ou Stand (rester)
+
 -Tour automatique du croupier
+
 -Détection des conditions de victoire
+
 -Affichage clair du déroulement de la partie
