@@ -58,4 +58,4 @@ Eloane Mouton
 
 Théo Pachoutinsky
 
-Maelie Spina-Lutringer
+Maëlie Spina--Lutringer
