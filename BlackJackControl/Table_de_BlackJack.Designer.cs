@@ -520,6 +520,7 @@
             SPLITcarte4.Name = "SPLITcarte4";
             SPLITcarte4.Size = new Size(79, 123);
             SPLITcarte4.TabIndex = 46;
+            SPLITcarte4.Load += SPLITcarte4_Load;
             // 
             // SPLITcarte1
             // 
@@ -528,6 +529,7 @@
             SPLITcarte1.Name = "SPLITcarte1";
             SPLITcarte1.Size = new Size(79, 123);
             SPLITcarte1.TabIndex = 47;
+            SPLITcarte1.Load += SPLITcarte1_Load;
             // 
             // SPLITcarte5
             // 
@@ -536,6 +538,7 @@
             SPLITcarte5.Name = "SPLITcarte5";
             SPLITcarte5.Size = new Size(79, 123);
             SPLITcarte5.TabIndex = 48;
+            SPLITcarte5.Load += SPLITcarte5_Load;
             // 
             // SPLITcarte6
             // 
@@ -553,6 +556,7 @@
             SPLITcarte2.Name = "SPLITcarte2";
             SPLITcarte2.Size = new Size(79, 123);
             SPLITcarte2.TabIndex = 50;
+            SPLITcarte2.Load += SPLITcarte2_Load;
             // 
             // SPLITcarte3
             // 
@@ -561,6 +565,7 @@
             SPLITcarte3.Name = "SPLITcarte3";
             SPLITcarte3.Size = new Size(79, 123);
             SPLITcarte3.TabIndex = 51;
+            SPLITcarte3.Load += SPLITcarte3_Load;
             // 
             // textboxsplit
             // 
@@ -569,6 +574,7 @@
             textboxsplit.Size = new Size(117, 23);
             textboxsplit.TabIndex = 52;
             textboxsplit.Visible = false;
+            textboxsplit.TextChanged += textboxsplit_TextChanged;
             // 
             // SPLITcarte7
             // 
@@ -577,6 +583,7 @@
             SPLITcarte7.Name = "SPLITcarte7";
             SPLITcarte7.Size = new Size(79, 123);
             SPLITcarte7.TabIndex = 53;
+            SPLITcarte7.Load += SPLITcarte7_Load;
             // 
             // SPLITcarte8
             // 
@@ -585,6 +592,7 @@
             SPLITcarte8.Name = "SPLITcarte8";
             SPLITcarte8.Size = new Size(79, 123);
             SPLITcarte8.TabIndex = 55;
+            SPLITcarte8.Load += SPLITcarte8_Load;
             // 
             // TableDeBlackJack
             // 

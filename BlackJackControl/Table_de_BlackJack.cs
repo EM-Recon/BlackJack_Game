@@ -18,7 +18,7 @@ namespace BlackJack
     {
         Joueur joueur1 = new Joueur("Player1");
         Joueur croupier = new Joueur("Croupier");
-        
+
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
@@ -76,7 +76,7 @@ namespace BlackJack
                 _etapeTirageCarte = 0;
                 _etapeTirageCarteCroupier = 0;
                 TirerCarteEnEtapes(_etapeTirageCarte);
-                
+
 
                 return;
 
@@ -229,7 +229,7 @@ namespace BlackJack
             timer1.Start();
             while (croupier.Score < 17)
             {
-                
+
                 switch (etape1)
                 {
                     case 0:
@@ -267,11 +267,11 @@ namespace BlackJack
                         textboxCroupier.Text = croupier.Score.ToString();
 
                         // Fin du tirage automatique du croupier
-                        
+
                         break;
                 }
                 return;
-            } 
+            }
             if (croupier.Score >= 17)
             {
                 timer1.Stop();
@@ -279,7 +279,7 @@ namespace BlackJack
             }
         }
 
-        
+
 
 
 
@@ -310,7 +310,7 @@ namespace BlackJack
         }
         private void button1_Click_2(object sender, EventArgs e)
         {
-       
+
 
         }
 
@@ -324,7 +324,7 @@ namespace BlackJack
             {
                 TirerCarteCroupier(_etapeTirageCarteCroupier);
             }
-            
+
 
             // HIT
             ButtonHit.Enabled = false;
@@ -722,8 +722,8 @@ namespace BlackJack
             TirerCarte();
             textboxJoueur.Text = joueur1.Score.ToString();
             TirerCarteCroupier(_etapeTirageCarteCroupier);
-            
-            
+
+
             verifierDefaite();
 
             Cursor.Current = Cursors.Hand;
@@ -770,27 +770,27 @@ namespace BlackJack
             {
                 MessageBox.Show("Perdu ! Vous avez dépassé 21.");
                 maMise = 0;
-                
+
             }
             else if (croupier.Score > 21)
             {
                 MessageBox.Show("Gagné ! Le croupier a dépassé 21.");
                 monArgent += maMise * 2;
                 maMise = 0;
-                
+
             }
             else if (joueur1.Score > croupier.Score)
             {
                 MessageBox.Show("Gagné ! Votre score est de " + joueur1.Score + ".");
                 monArgent += maMise * 2;
                 maMise = 0;
-                
+
             }
             else if (joueur1.Score < croupier.Score)
             {
                 MessageBox.Show("Perdu ! Votre score est de " + joueur1.Score + ".");
                 maMise = 0;
-                
+
             }
             else
             {
@@ -897,6 +897,46 @@ namespace BlackJack
             {
                 TirerCarteEnEtapes(_etapeTirageCarte);
             }
+        }
+
+        private void SPLITcarte1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte2_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte3_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte4_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte5_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte7_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SPLITcarte8_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textboxsplit_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
