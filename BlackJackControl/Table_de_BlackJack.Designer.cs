@@ -499,7 +499,6 @@
             // button_all_in
             // 
             button_all_in.BackColor = Color.Transparent;
-            button_all_in.BackgroundImage = (Image)resources.GetObject("button_all_in.BackgroundImage");
             button_all_in.BackgroundImageLayout = ImageLayout.Zoom;
             button_all_in.FlatStyle = FlatStyle.Popup;
             button_all_in.Location = new Point(29, 563);
@@ -581,6 +580,10 @@
             this.SPLITcarte8.Name = "SPLITcarte8";
             this.SPLITcarte8.Size = new Size(79, 123);
             this.SPLITcarte8.TabIndex = 55;
+            // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
             // 
             // TableDeBlackJack
             // 
