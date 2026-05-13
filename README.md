@@ -26,3 +26,36 @@ Le jeu inclut :
 Language : C#
 
 Outils : GitHub et Visual Studio 2022
+
+
+## Règles du Jeu
+
+Le joueur commence avec deux cartes.
+
+Le croupier reçoit également deux cartes (dont une face cachée).
+
+Le joueur peut :
+
+Hit → tirer une carte
+
+Stand → arrêter de tirer
+
+Surrender → Abandonne la main et reprend la moitié de la mise
+
+Double → Double la mise en tirant une carte sans pouvoir tirer par la suite
+
+Split → Sépare 2 même carte afin d'avoir 2 jeux sur table
+
+Si le joueur dépasse 21 → Bust, il perd.
+
+Le croupier tire jusqu’à atteindre 17 ou plus.
+
+Le gagnant est celui qui a la valeur la plus proche de 21 sans dépasser.
+
+## Auteurs
+
+Mouton Eloane
+
+Théo Pachoutinsky
+
+Maëlie Spina
