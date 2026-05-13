@@ -79,8 +79,8 @@
             SPLITcarte2 = new BlackJackControl.CarteControl();
             SPLITcarte3 = new BlackJackControl.CarteControl();
             textboxsplit = new TextBox();
-            this.SPLITcarte7 = new BlackJackControl.CarteControl();
-            this.SPLITcarte8 = new BlackJackControl.CarteControl();
+            SPLITcarte7 = new BlackJackControl.CarteControl();
+            SPLITcarte8 = new BlackJackControl.CarteControl();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
@@ -499,6 +499,7 @@
             // button_all_in
             // 
             button_all_in.BackColor = Color.Transparent;
+            button_all_in.BackgroundImage = (Image)resources.GetObject("button_all_in.BackgroundImage");
             button_all_in.BackgroundImageLayout = ImageLayout.Zoom;
             button_all_in.FlatStyle = FlatStyle.Popup;
             button_all_in.Location = new Point(29, 563);
@@ -507,6 +508,10 @@
             button_all_in.TabIndex = 45;
             button_all_in.UseVisualStyleBackColor = false;
             button_all_in.Click += button_all_in_Click;
+            // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
             // 
             // SPLITcarte4
             // 
@@ -567,23 +572,19 @@
             // 
             // SPLITcarte7
             // 
-            this.SPLITcarte7.Carte = null;
-            this.SPLITcarte7.Location = new Point(741, 459);
-            this.SPLITcarte7.Name = "SPLITcarte7";
-            this.SPLITcarte7.Size = new Size(79, 123);
-            this.SPLITcarte7.TabIndex = 53;
+            SPLITcarte7.Carte = null;
+            SPLITcarte7.Location = new Point(741, 459);
+            SPLITcarte7.Name = "SPLITcarte7";
+            SPLITcarte7.Size = new Size(79, 123);
+            SPLITcarte7.TabIndex = 53;
             // 
             // SPLITcarte8
             // 
-            this.SPLITcarte8.Carte = null;
-            this.SPLITcarte8.Location = new Point(777, 488);
-            this.SPLITcarte8.Name = "SPLITcarte8";
-            this.SPLITcarte8.Size = new Size(79, 123);
-            this.SPLITcarte8.TabIndex = 55;
-            // 
-            // timer1
-            // 
-            timer1.Tick += timer1_Tick;
+            SPLITcarte8.Carte = null;
+            SPLITcarte8.Location = new Point(777, 488);
+            SPLITcarte8.Name = "SPLITcarte8";
+            SPLITcarte8.Size = new Size(79, 123);
+            SPLITcarte8.TabIndex = 55;
             // 
             // TableDeBlackJack
             // 
@@ -593,9 +594,9 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1080, 876);
-            Controls.Add(this.SPLITcarte8);
+            Controls.Add(SPLITcarte8);
             Controls.Add(SPLITcarte4);
-            Controls.Add(this.SPLITcarte7);
+            Controls.Add(SPLITcarte7);
             Controls.Add(textboxsplit);
             Controls.Add(SPLITcarte3);
             Controls.Add(SPLITcarte2);
