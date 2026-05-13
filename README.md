@@ -54,8 +54,8 @@ Le gagnant est celui qui a la valeur la plus proche de 21 sans dépasser.
 
 ## Auteurs
 
-Mouton Eloane
+Eloane Mouton
 
 Théo Pachoutinsky
 
-Maëlie Spina
+Maelie Spina-Lutringer
