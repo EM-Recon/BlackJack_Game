@@ -18,6 +18,7 @@ namespace BlackJack
     {
         Joueur joueur1 = new Joueur("Player1");
         Joueur croupier = new Joueur("Croupier");
+        
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
@@ -28,6 +29,8 @@ namespace BlackJack
             ButtonSplit.Visible = false;
             ButtonDouble.Visible = false;
             ButtonSurrender.Visible = false;
+            timer1.Interval = 800;
+            _userGuard = true;
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -37,20 +40,20 @@ namespace BlackJack
 
         private Random rnd = new Random();
         int nbCartesTirees = 0;
+        private int _etapeTirageCarte;
+        private bool _userGuard;
+        private int _etapeTirageCarteCroupier;
 
         private void button1_Click_1(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
+
             textboxJoueur.Visible = true;
             textboxJoueur.Enabled.ToString();
             textboxJoueur.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
             textboxJoueur.TextAlign = HorizontalAlignment.Center;
             textboxJoueur.Size = new Size(60, 60);
-
-            textboxCroupier.Visible = true;
-            textboxCroupier.Enabled.ToString();
-            textboxCroupier.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
-            textboxCroupier.TextAlign = HorizontalAlignment.Center;
-            textboxCroupier.Size = new Size(60, 60);
 
             TirerCarte();
             textboxJoueur.Text = joueur1.Score.ToString();
@@ -68,44 +71,16 @@ namespace BlackJack
                 ButtonStand.BackColor = Color.White;
                 ButtonStand.FlatStyle = FlatStyle.Standard;
 
-
-                Carte1.Carte = TirerCarteAleatoire();
-                joueur1.AjouterCarte(Carte1.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-
-                CarteCroupier1.Carte = TirerCarteAleatoire();
-                croupier.AjouterCarte(CarteCroupier1.Carte);
-                textboxCroupier.Text = croupier.Score.ToString();
-
-                Carte2.Carte = TirerCarteAleatoire();
-                joueur1.AjouterCarte(Carte2.Carte);
-                textboxJoueur.Text = joueur1.Score.ToString();
-
-                Carte2.ShowFace();
-                CarteCroupier1.ShowFace();
-                Carte1.ShowFace();
-
-                nbCartesTirees = 2;
-                textboxJoueur.Text = joueur1.Score.ToString();
-
-                if (joueur1.Score == 21 && joueur1.Main.Count == 2)
-                {
-                    MessageBox.Show("Blackjack ! Vous gagnez 1,5x votre mise !");
-                    monArgent += (int)(maMise * 2.5); // gain classique : mise + 1,5x mise
-                    maMise = 0;
-
-                    joueur1.ViderMain();
-                    croupier.ViderMain();
-                    ResetToInitialState();
-                    MettreAJourAffichage();
-                    return;
-                }
+                timer1.Start();
+                _userGuard = false;
+                _etapeTirageCarte = 0;
+                _etapeTirageCarteCroupier = 0;
+                TirerCarteEnEtapes(_etapeTirageCarte);
+                
 
                 return;
 
             }
-
-
             if (nbCartesTirees == 2)
             {
                 Carte3.Show();
@@ -192,49 +167,120 @@ namespace BlackJack
             }
         }
 
-        private void TirerCarteCroupier()
+        private void TirerCarteEnEtapes(int etape)
         {
-            if (croupier.Score < 17)
+            switch (etape)
             {
-                CarteCroupier2.Show();
-                CarteCroupier2.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier2.ShowFace();
-                croupier.AjouterCarte(CarteCroupier2.Carte);
-                textboxCroupier.Text = croupier.Score.ToString();
+                case 0:
+                    Carte1.Carte = TirerCarteAleatoire();
+                    joueur1.AjouterCarte(Carte1.Carte);
+                    textboxJoueur.Text = joueur1.Score.ToString();
+                    Carte1.ShowFace();
 
+                    _etapeTirageCarte++;
+                    break;
+
+                case 1:
+                    textboxCroupier.Visible = true;
+                    textboxCroupier.Enabled.ToString();
+                    textboxCroupier.Font = new Font(textboxJoueur.Font.FontFamily, 30, FontStyle.Bold);
+                    textboxCroupier.TextAlign = HorizontalAlignment.Center;
+                    textboxCroupier.Size = new Size(60, 60);
+                    CarteCroupier1.Carte = TirerCarteAleatoire();
+                    croupier.AjouterCarte(CarteCroupier1.Carte);
+                    textboxCroupier.Text = croupier.Score.ToString();
+                    CarteCroupier1.ShowFace();
+
+                    _etapeTirageCarte++;
+                    break;
+
+
+                case 2:
+                    Carte2.Carte = TirerCarteAleatoire();
+                    joueur1.AjouterCarte(Carte2.Carte);
+                    textboxJoueur.Text = joueur1.Score.ToString();
+                    Carte2.ShowFace();
+
+                    nbCartesTirees = 2;
+                    textboxJoueur.Text = joueur1.Score.ToString();
+
+                    timer1.Stop(); // Arrêter le timer après les 3 premières cartes
+                    _etapeTirageCarte = 0; // Réinitialiser pour les prochains tirages
+                    _userGuard = true; // Permettre à l'utilisateur d'interagir à nouveau
+
+                    if (joueur1.Score == 21 && joueur1.Main.Count == 2)
+                    {
+                        MessageBox.Show("Blackjack ! Vous gagnez 1,5x votre mise !");
+                        monArgent += (int)(maMise * 2.5); // gain classique : mise + 1,5x mise
+                        maMise = 0;
+
+                        joueur1.ViderMain();
+                        croupier.ViderMain();
+                        ResetToInitialState();
+                        MettreAJourAffichage();
+                        return;
+                    }
+                    break;
             }
-            if (croupier.Score < 17)
+            return;
+        }
+        private void TirerCarteCroupier(int etape1)
+        {
+            timer1.Start();
+            while (croupier.Score < 17)
             {
-                CarteCroupier3.Show();
-                CarteCroupier3.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier3.ShowFace();
-                croupier.AjouterCarte(CarteCroupier3.Carte);
-                textboxCroupier.Text = croupier.Score.ToString();
+                
+                switch (etape1)
+                {
+                    case 0:
+                        CarteCroupier2.Show();
+                        CarteCroupier2.Carte = TirerCarteAleatoire();
+                        CarteCroupier2.ShowFace();
+                        croupier.AjouterCarte(CarteCroupier2.Carte);
+                        textboxCroupier.Text = croupier.Score.ToString();
+                        _etapeTirageCarteCroupier++;
+                        break;
 
-            }
-            if (croupier.Score < 17)
+                    case 1:
+                        CarteCroupier3.Show();
+                        CarteCroupier3.Carte = TirerCarteAleatoire();
+                        CarteCroupier3.ShowFace();
+                        croupier.AjouterCarte(CarteCroupier3.Carte);
+                        textboxCroupier.Text = croupier.Score.ToString();
+                        _etapeTirageCarteCroupier++;
+                        break;
+
+                    case 2:
+                        CarteCroupier4.Show();
+                        CarteCroupier4.Carte = TirerCarteAleatoire();
+                        CarteCroupier4.ShowFace();
+                        croupier.AjouterCarte(CarteCroupier4.Carte);
+                        textboxCroupier.Text = croupier.Score.ToString();
+                        _etapeTirageCarteCroupier++;
+                        break;
+
+                    case 3:
+                        CarteCroupier5.Show();
+                        CarteCroupier5.Carte = TirerCarteAleatoire();
+                        CarteCroupier5.ShowFace();
+                        croupier.AjouterCarte(CarteCroupier5.Carte);
+                        textboxCroupier.Text = croupier.Score.ToString();
+
+                        // Fin du tirage automatique du croupier
+                        
+                        break;
+                }
+                return;
+            } 
+            if (croupier.Score >= 17)
             {
-                CarteCroupier4.Show();
-                CarteCroupier4.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier4.ShowFace();
-                croupier.AjouterCarte(CarteCroupier4.Carte);
-                textboxCroupier.Text = croupier.Score.ToString();
-
-            }
-            if (croupier.Score < 17)
-            {
-                CarteCroupier5.Show();
-                CarteCroupier5.Carte = TirerCarteAleatoire();
-                Thread.Sleep(300);
-                CarteCroupier5.ShowFace();
-                croupier.AjouterCarte(CarteCroupier5.Carte);
-                textboxCroupier.Text = croupier.Score.ToString();
-
+                timer1.Stop();
+                _etapeTirageCarteCroupier = 0; // Réinitialiser pour les prochains tirages
             }
         }
+
+        
+
 
 
 
@@ -270,9 +316,15 @@ namespace BlackJack
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            if (!_userGuard)
+                return;
             Cursor.Current = Cursors.Hand;
-            TirerCarteCroupier();
+
+            while (croupier.Score < 17)
+            {
+                TirerCarteCroupier(_etapeTirageCarteCroupier);
+            }
+            
 
             // HIT
             ButtonHit.Enabled = false;
@@ -332,8 +384,9 @@ namespace BlackJack
             croupier.ViderMain();
             ResetToInitialState();
             MettreAJourAffichage();
-
+            timer1.Stop();
         }
+
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
@@ -427,12 +480,16 @@ namespace BlackJack
             maMise = 0;
             Mise.Text = maMise.ToString();
 
+            textboxJoueur.Visible = false;
+            textboxCroupier.Visible = false;
 
         }
 
 
         private void ButtonSurrender_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             ResetToInitialState();
             MettreAJourAffichage();
             ResetToInitialState();
@@ -440,6 +497,8 @@ namespace BlackJack
 
         private void button_jeton_1_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             if (monArgent >= 1)
             {
                 maMise = maMise + 1;
@@ -457,6 +516,8 @@ namespace BlackJack
 
         private void button_jeton_5_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             if (monArgent >= 5)
             {
                 maMise = maMise + 5;
@@ -475,6 +536,8 @@ namespace BlackJack
 
         private void button_jeton_10_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             if (monArgent >= 10)
             {
                 maMise = maMise + 10;
@@ -491,6 +554,8 @@ namespace BlackJack
 
         private void button_jeton_25_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             if (monArgent >= 25)
             {
                 maMise = maMise + 25;
@@ -552,7 +617,8 @@ namespace BlackJack
 
         private void button1_Click_3(object sender, EventArgs e)
         {
-
+            if (!_userGuard)
+                return;
 
             // On cache aussi le bouton Miser et les jetons
             button_miser.Visible = false;
@@ -648,12 +714,16 @@ namespace BlackJack
 
         private void ButtonDouble_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             Mise.Text = (maMise * 2).ToString();
             monArgent = (monArgent - maMise);
             soldes.Text = monArgent.ToString();
             TirerCarte();
             textboxJoueur.Text = joueur1.Score.ToString();
-            TirerCarteCroupier();
+            TirerCarteCroupier(_etapeTirageCarteCroupier);
+            
+            
             verifierDefaite();
 
             Cursor.Current = Cursors.Hand;
@@ -700,23 +770,27 @@ namespace BlackJack
             {
                 MessageBox.Show("Perdu ! Vous avez dépassé 21.");
                 maMise = 0;
+                
             }
             else if (croupier.Score > 21)
             {
                 MessageBox.Show("Gagné ! Le croupier a dépassé 21.");
                 monArgent += maMise * 2;
                 maMise = 0;
+                
             }
             else if (joueur1.Score > croupier.Score)
             {
                 MessageBox.Show("Gagné ! Votre score est de " + joueur1.Score + ".");
                 monArgent += maMise * 2;
                 maMise = 0;
+                
             }
             else if (joueur1.Score < croupier.Score)
             {
                 MessageBox.Show("Perdu ! Votre score est de " + joueur1.Score + ".");
                 maMise = 0;
+                
             }
             else
             {
@@ -789,6 +863,8 @@ namespace BlackJack
 
         private void button1_Click_4(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             monArgent = monArgent + maMise;
             maMise = 0;
             MettreAJourAffichage();
@@ -796,6 +872,8 @@ namespace BlackJack
 
         private void button_all_in_Click(object sender, EventArgs e)
         {
+            if (!_userGuard)
+                return;
             if (monArgent > 0)
             {
                 maMise += monArgent;
@@ -806,6 +884,13 @@ namespace BlackJack
             else
             {
                 MessageBox.Show("Vous n'avez plus d'argent pour ALL IN !");
+            }
+        }
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            if (_etapeTirageCarte > 0)
+            {
+                TirerCarteEnEtapes(_etapeTirageCarte);
             }
         }
     }

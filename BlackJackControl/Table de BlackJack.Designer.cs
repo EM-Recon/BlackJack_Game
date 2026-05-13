@@ -490,7 +490,6 @@
             // button_all_in
             // 
             button_all_in.BackColor = Color.Transparent;
-            button_all_in.BackgroundImage = (Image)resources.GetObject("button_all_in.BackgroundImage");
             button_all_in.BackgroundImageLayout = ImageLayout.Zoom;
             button_all_in.FlatStyle = FlatStyle.Popup;
             button_all_in.Location = new Point(29, 563);
@@ -499,6 +498,10 @@
             button_all_in.TabIndex = 45;
             button_all_in.UseVisualStyleBackColor = false;
             button_all_in.Click += button_all_in_Click;
+            // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
             // 
             // TableDeBlackJack
             // 
