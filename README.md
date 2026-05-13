@@ -21,6 +21,8 @@ Le jeu inclut :
 
 -Affichage clair du déroulement de la partie
 
-##Technologies utilisées
+## Technologies utilisées
+
 Language : C#
+
 Outils : GitHub et Visual Studio 2022
