@@ -262,9 +262,9 @@ namespace BlackJack
         {
 
         }
-
         private void button1_Click_2(object sender, EventArgs e)
         {
+       
 
         }
 
@@ -807,6 +807,11 @@ namespace BlackJack
             {
                 MessageBox.Show("Vous n'avez plus d'argent pour ALL IN !");
             }
+        }
+
+        private void SPLITcarte6_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

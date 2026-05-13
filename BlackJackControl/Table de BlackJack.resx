@@ -53719,7 +53719,7 @@
   <data name="button_croix.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAEcAAABJCAYAAABvujtvAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vwAADr8BOAVTJAAANLxJREFUeF5lnHeYXWXZr8dM2WX1svv03ksyycxkStq09EmmpJdJ7wkh9CYgIkjv
+        vQAADr0BR/uQrQAANLxJREFUeF5lnHeYXWXZr8dM2WX1svv03ksyycxkStq09EmmpJdJ7wkh9CYgIkjv
         ooiooGBB5bN8cvSgH8VCJ5UEAlIEUbB851zX+es+1/OuPQHP+eO51i4ze691v7/n9zxr7fW+OVaDi6nC
         wWx0sBod7CYPR6LZw2nxsZu9c+E0+8Hr8r681+Bi1TtYdQ5WrYtd76FXOUSKDULJKKFYhFAiglYaJdXo
         UzEjQ1NPObP665izsIWhkXaWjHWybKKLZaOdLFraztzhJlq6yihuTGCXmhQkI4TiwWdFCnX0chu71sNp
@@ -53950,7 +53950,7 @@
   <data name="button_all_in.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAk4AAACoCAYAAAAW22FDAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wQAADsEBuJFr7QAA/7JJREFUeF6EvXV4VkfXPZzk9hgSTwhOEtzdCZZAcCmlLaUUK+5uhbZQb5G2uLuU
+        vwAADr8BOAVTJAAA/7JJREFUeF6EvXV4VkfXPZzk9hgSTwhOEtzdCZZAcCmlLaUUK+5uhbZQb5G2uLuU
         4l6c4hbBgsQhITjBnvVda8+c5C7P83u/P9Y158yZM2d0z5o9e+a4mIuYYQo1wVzYDEcpB6zFLKCfrYQN
         3mW9xXWEOeAId8BawgpLMQvcCqnw5iK8doO5qEXgFuwGUyhhgkmem2Er5YC9pB3W4haYippgLmqCpaQV
         pmJmmIuZYSpqhlsRBWtJG+xhdliKmmAtaYWlhAXmYia4l3aHRxl3WEraYClhhVsRk4Dvm4tbxI9xW4qr
@@ -56965,6 +56965,9 @@
   </data>
   <metadata name="timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 20</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>25</value>
   </metadata>
   <data name="$this.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>

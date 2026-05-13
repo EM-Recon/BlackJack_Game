@@ -72,6 +72,15 @@
             button_croix = new Button();
             button_all_in = new Button();
             timer1 = new System.Windows.Forms.Timer(components);
+            SPLITcarte4 = new BlackJackControl.CarteControl();
+            SPLITcarte1 = new BlackJackControl.CarteControl();
+            SPLITcarte5 = new BlackJackControl.CarteControl();
+            SPLITcarte6 = new BlackJackControl.CarteControl();
+            SPLITcarte2 = new BlackJackControl.CarteControl();
+            SPLITcarte3 = new BlackJackControl.CarteControl();
+            textboxsplit = new TextBox();
+            this.SPLITcarte7 = new BlackJackControl.CarteControl();
+            this.SPLITcarte8 = new BlackJackControl.CarteControl();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
@@ -338,7 +347,7 @@
             soldes.BackColor = Color.DarkGreen;
             soldes.BorderStyle = BorderStyle.None;
             soldes.ForeColor = SystemColors.Window;
-            soldes.Location = new Point(955, 419);
+            soldes.Location = new Point(955, 374);
             soldes.Name = "soldes";
             soldes.Size = new Size(97, 16);
             soldes.TabIndex = 27;
@@ -350,7 +359,7 @@
             Mise.BackColor = Color.DarkGreen;
             Mise.BorderStyle = BorderStyle.None;
             Mise.ForeColor = Color.White;
-            Mise.Location = new Point(955, 387);
+            Mise.Location = new Point(955, 340);
             Mise.Name = "Mise";
             Mise.Size = new Size(97, 16);
             Mise.TabIndex = 28;
@@ -395,7 +404,7 @@
             // 
             // textboxJoueur
             // 
-            textboxJoueur.Location = new Point(258, 462);
+            textboxJoueur.Location = new Point(203, 459);
             textboxJoueur.Name = "textboxJoueur";
             textboxJoueur.Size = new Size(117, 23);
             textboxJoueur.TabIndex = 35;
@@ -466,7 +475,7 @@
             pictureBox2.BackgroundImageLayout = ImageLayout.Zoom;
             pictureBox2.Enabled = false;
             pictureBox2.InitialImage = (Image)resources.GetObject("pictureBox2.InitialImage");
-            pictureBox2.Location = new Point(871, 341);
+            pictureBox2.Location = new Point(870, 296);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(211, 150);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
@@ -500,6 +509,79 @@
             button_all_in.UseVisualStyleBackColor = false;
             button_all_in.Click += button_all_in_Click;
             // 
+            // SPLITcarte4
+            // 
+            SPLITcarte4.Carte = null;
+            SPLITcarte4.Location = new Point(285, 488);
+            SPLITcarte4.Name = "SPLITcarte4";
+            SPLITcarte4.Size = new Size(79, 123);
+            SPLITcarte4.TabIndex = 46;
+            // 
+            // SPLITcarte1
+            // 
+            SPLITcarte1.Carte = null;
+            SPLITcarte1.Location = new Point(372, 399);
+            SPLITcarte1.Name = "SPLITcarte1";
+            SPLITcarte1.Size = new Size(79, 123);
+            SPLITcarte1.TabIndex = 47;
+            // 
+            // SPLITcarte5
+            // 
+            SPLITcarte5.Carte = null;
+            SPLITcarte5.Location = new Point(676, 399);
+            SPLITcarte5.Name = "SPLITcarte5";
+            SPLITcarte5.Size = new Size(79, 123);
+            SPLITcarte5.TabIndex = 48;
+            // 
+            // SPLITcarte6
+            // 
+            SPLITcarte6.Carte = null;
+            SPLITcarte6.Location = new Point(703, 434);
+            SPLITcarte6.Name = "SPLITcarte6";
+            SPLITcarte6.Size = new Size(79, 123);
+            SPLITcarte6.TabIndex = 49;
+            SPLITcarte6.Load += SPLITcarte6_Load;
+            // 
+            // SPLITcarte2
+            // 
+            SPLITcarte2.Carte = null;
+            SPLITcarte2.Location = new Point(345, 434);
+            SPLITcarte2.Name = "SPLITcarte2";
+            SPLITcarte2.Size = new Size(79, 123);
+            SPLITcarte2.TabIndex = 50;
+            // 
+            // SPLITcarte3
+            // 
+            SPLITcarte3.Carte = null;
+            SPLITcarte3.Location = new Point(311, 459);
+            SPLITcarte3.Name = "SPLITcarte3";
+            SPLITcarte3.Size = new Size(79, 123);
+            SPLITcarte3.TabIndex = 51;
+            // 
+            // textboxsplit
+            // 
+            textboxsplit.Location = new Point(816, 452);
+            textboxsplit.Name = "textboxsplit";
+            textboxsplit.Size = new Size(117, 23);
+            textboxsplit.TabIndex = 52;
+            textboxsplit.Visible = false;
+            // 
+            // SPLITcarte7
+            // 
+            this.SPLITcarte7.Carte = null;
+            this.SPLITcarte7.Location = new Point(741, 459);
+            this.SPLITcarte7.Name = "SPLITcarte7";
+            this.SPLITcarte7.Size = new Size(79, 123);
+            this.SPLITcarte7.TabIndex = 53;
+            // 
+            // SPLITcarte8
+            // 
+            this.SPLITcarte8.Carte = null;
+            this.SPLITcarte8.Location = new Point(777, 488);
+            this.SPLITcarte8.Name = "SPLITcarte8";
+            this.SPLITcarte8.Size = new Size(79, 123);
+            this.SPLITcarte8.TabIndex = 55;
+            // 
             // TableDeBlackJack
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -508,6 +590,15 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1080, 876);
+            Controls.Add(this.SPLITcarte8);
+            Controls.Add(SPLITcarte4);
+            Controls.Add(this.SPLITcarte7);
+            Controls.Add(textboxsplit);
+            Controls.Add(SPLITcarte3);
+            Controls.Add(SPLITcarte2);
+            Controls.Add(SPLITcarte6);
+            Controls.Add(SPLITcarte5);
+            Controls.Add(SPLITcarte1);
             Controls.Add(button_all_in);
             Controls.Add(button_croix);
             Controls.Add(textboxCroupier);
@@ -604,6 +695,19 @@
         private Button button_croix;
         private Button button_all_in;
         private System.Windows.Forms.Timer timer1;
+        private BlackJackControl.CarteControl SPLITcarte4;
+        private BlackJackControl.CarteControl SPLITcarte1;
+        private BlackJackControl.CarteControl SPLITcarte5;
+        private BlackJackControl.CarteControl SPLITcarte6;
+        private BlackJackControl.CarteControl SPLITcarte2;
+        private BlackJackControl.CarteControl SPLITcarte3;
+
+        private TextBox textBox1;
+   
+        private TextBox textBoxsplit;
+        private BlackJackControl.CarteControl SPLITcarte7;
+        private BlackJackControl.CarteControl SPLITcarte8;
+        private TextBox textboxsplit;
     }
    
-    }
+  }
