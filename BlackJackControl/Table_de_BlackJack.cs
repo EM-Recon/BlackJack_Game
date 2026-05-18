@@ -1,4 +1,6 @@
-﻿using BlackJack.BlackJackGame;
+﻿
+
+using BlackJack.BlackJackGame;
 using BlackJackControl;
 using System;
 using System.Collections.Generic;
