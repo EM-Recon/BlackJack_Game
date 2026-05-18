@@ -224,13 +224,10 @@ namespace BlackJack
             }
             return;
         }
-        private void TirerCarteCroupier(int etape1)
-        {
-            timer1.Start();
-            while (croupier.Score < 17)
-            {
 
-                switch (etape1)
+        private void TirerCarteCroupier(int etape)
+        {
+                switch (etape)
                 {
                     case 0:
                         CarteCroupier2.Show();
@@ -270,13 +267,12 @@ namespace BlackJack
 
                         break;
                 }
-                return;
-            }
             if (croupier.Score >= 17)
             {
                 timer1.Stop();
                 _etapeTirageCarteCroupier = 0; // Réinitialiser pour les prochains tirages
             }
+            return;
         }
 
 
@@ -319,12 +315,12 @@ namespace BlackJack
             if (!_userGuard)
                 return;
             Cursor.Current = Cursors.Hand;
-
+            timer1.Start();
             while (croupier.Score < 17)
             {
                 TirerCarteCroupier(_etapeTirageCarteCroupier);
             }
-
+            timer1.Stop();
 
             // HIT
             ButtonHit.Enabled = false;
@@ -887,10 +883,7 @@ namespace BlackJack
             }
         }
 
-        private void SPLITcarte6_Load(object sender, EventArgs e)
-        {
-
-        }
+        
         private void timer1_Tick(object sender, EventArgs e)
         {
             if (_etapeTirageCarte > 0)
@@ -901,42 +894,46 @@ namespace BlackJack
 
         private void SPLITcarte1_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte1.Hide();
         }
 
         private void SPLITcarte2_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte2.Hide();
         }
 
         private void SPLITcarte3_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte3.Hide();
         }
 
         private void SPLITcarte4_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte4.Hide();
         }
 
         private void SPLITcarte5_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte5.Hide();
+        }
+        private void SPLITcarte6_Load(object sender, EventArgs e)
+        {
+            SPLITcarte6.Hide();
         }
 
         private void SPLITcarte7_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte7.Hide();
         }
 
         private void SPLITcarte8_Load(object sender, EventArgs e)
         {
-
+            SPLITcarte8.Hide();
         }
 
         private void textboxsplit_TextChanged(object sender, EventArgs e)
         {
-
+            
         }
     }
 }
