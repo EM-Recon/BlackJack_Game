@@ -712,7 +712,13 @@ namespace BlackJack
         private void ButtonDouble_Click(object sender, EventArgs e)
         {
             if (!_userGuard)
+            return;
+            if (monArgent < maMise)
+            {
+                MessageBox.Show("Vous n'avez pas assez d'argent pour doubler votre mise !");
                 return;
+            }
+
             Mise.Text = (maMise * 2).ToString();
             monArgent = (monArgent - maMise);
             soldes.Text = monArgent.ToString();
