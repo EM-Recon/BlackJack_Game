@@ -711,6 +711,7 @@ namespace BlackJack
 
         private void ButtonDouble_Click(object sender, EventArgs e)
         {
+        
             if (!_userGuard)
             return;
             if (monArgent < maMise)
@@ -722,12 +723,14 @@ namespace BlackJack
             Mise.Text = (maMise * 2).ToString();
             monArgent = (monArgent - maMise);
             soldes.Text = monArgent.ToString();
+
             TirerCarte();
             textboxJoueur.Text = joueur1.Score.ToString();
-            TirerCarteCroupier(_etapeTirageCarteCroupier);
 
-
-            verifierDefaite();
+            while (croupier.Score < 17)
+            {
+                TirerCarteCroupier(_etapeTirageCarteCroupier);
+            }
 
             Cursor.Current = Cursors.Hand;
 

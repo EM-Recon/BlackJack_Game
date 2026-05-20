@@ -523,7 +523,7 @@
             // SPLITcarte4
             // 
             SPLITcarte4.Carte = null;
-            SPLITcarte4.Location = new Point(285, 488);
+            SPLITcarte4.Location = new Point(287, 484);
             SPLITcarte4.Name = "SPLITcarte4";
             SPLITcarte4.Size = new Size(79, 123);
             SPLITcarte4.TabIndex = 46;
@@ -541,7 +541,7 @@
             // SPLITcarte5
             // 
             SPLITcarte5.Carte = null;
-            SPLITcarte5.Location = new Point(676, 399);
+            SPLITcarte5.Location = new Point(640, 399);
             SPLITcarte5.Name = "SPLITcarte5";
             SPLITcarte5.Size = new Size(79, 123);
             SPLITcarte5.TabIndex = 48;
@@ -550,7 +550,7 @@
             // SPLITcarte6
             // 
             SPLITcarte6.Carte = null;
-            SPLITcarte6.Location = new Point(703, 434);
+            SPLITcarte6.Location = new Point(676, 419);
             SPLITcarte6.Name = "SPLITcarte6";
             SPLITcarte6.Size = new Size(79, 123);
             SPLITcarte6.TabIndex = 49;
@@ -559,7 +559,7 @@
             // SPLITcarte2
             // 
             SPLITcarte2.Carte = null;
-            SPLITcarte2.Location = new Point(345, 434);
+            SPLITcarte2.Location = new Point(346, 419);
             SPLITcarte2.Name = "SPLITcarte2";
             SPLITcarte2.Size = new Size(79, 123);
             SPLITcarte2.TabIndex = 50;
@@ -568,7 +568,7 @@
             // SPLITcarte3
             // 
             SPLITcarte3.Carte = null;
-            SPLITcarte3.Location = new Point(311, 459);
+            SPLITcarte3.Location = new Point(317, 452);
             SPLITcarte3.Name = "SPLITcarte3";
             SPLITcarte3.Size = new Size(79, 123);
             SPLITcarte3.TabIndex = 51;
@@ -586,7 +586,7 @@
             // SPLITcarte7
             // 
             SPLITcarte7.Carte = null;
-            SPLITcarte7.Location = new Point(741, 459);
+            SPLITcarte7.Location = new Point(703, 452);
             SPLITcarte7.Name = "SPLITcarte7";
             SPLITcarte7.Size = new Size(79, 123);
             SPLITcarte7.TabIndex = 53;
@@ -595,7 +595,7 @@
             // SPLITcarte8
             // 
             SPLITcarte8.Carte = null;
-            SPLITcarte8.Location = new Point(777, 488);
+            SPLITcarte8.Location = new Point(737, 484);
             SPLITcarte8.Name = "SPLITcarte8";
             SPLITcarte8.Size = new Size(79, 123);
             SPLITcarte8.TabIndex = 55;
