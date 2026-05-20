@@ -617,9 +617,6 @@ namespace BlackJack
             if (!_userGuard)
                 return;
 
-            // On cache aussi le bouton Miser et les jetons
-            button_miser.Visible = false;
-            button_jeton_1.Visible = false;
             if (maMise > 0)
             {
                 ButtonHit.Visible = true;

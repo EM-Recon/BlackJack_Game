@@ -720,13 +720,10 @@
         private BlackJackControl.CarteControl SPLITcarte6;
         private BlackJackControl.CarteControl SPLITcarte2;
         private BlackJackControl.CarteControl SPLITcarte3;
-
         private TextBox textBox1;
-   
-        private TextBox textBoxsplit;
+        private TextBox textboxsplit;
         private BlackJackControl.CarteControl SPLITcarte7;
         private BlackJackControl.CarteControl SPLITcarte8;
-        private TextBox textboxsplit;
     }
    
   }
