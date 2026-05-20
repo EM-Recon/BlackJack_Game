@@ -299,6 +299,7 @@
             button_jeton_1.BackColor = Color.Transparent;
             button_jeton_1.BackgroundImage = (Image)resources.GetObject("button_jeton_1.BackgroundImage");
             button_jeton_1.BackgroundImageLayout = ImageLayout.Stretch;
+            button_jeton_1.FlatStyle = FlatStyle.Popup;
             button_jeton_1.ForeColor = SystemColors.InfoText;
             button_jeton_1.Image = (Image)resources.GetObject("button_jeton_1.Image");
             button_jeton_1.Location = new Point(39, 488);
@@ -313,7 +314,9 @@
             button_jeton_5.BackColor = Color.Transparent;
             button_jeton_5.BackgroundImage = (Image)resources.GetObject("button_jeton_5.BackgroundImage");
             button_jeton_5.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_5.Location = new Point(39, 422);
+            button_jeton_5.FlatStyle = FlatStyle.Popup;
+            button_jeton_5.ForeColor = SystemColors.InactiveCaptionText;
+            button_jeton_5.Location = new Point(39, 428);
             button_jeton_5.Name = "button_jeton_5";
             button_jeton_5.Size = new Size(79, 69);
             button_jeton_5.TabIndex = 24;
@@ -322,24 +325,28 @@
             // 
             // button_jeton_10
             // 
+            button_jeton_10.BackColor = Color.Transparent;
             button_jeton_10.BackgroundImage = (Image)resources.GetObject("button_jeton_10.BackgroundImage");
             button_jeton_10.BackgroundImageLayout = ImageLayout.Zoom;
+            button_jeton_10.FlatStyle = FlatStyle.Popup;
             button_jeton_10.Location = new Point(39, 360);
             button_jeton_10.Name = "button_jeton_10";
             button_jeton_10.Size = new Size(79, 69);
             button_jeton_10.TabIndex = 25;
-            button_jeton_10.UseVisualStyleBackColor = true;
+            button_jeton_10.UseVisualStyleBackColor = false;
             button_jeton_10.Click += button_jeton_10_Click;
             // 
             // button_jeton_25
             // 
+            button_jeton_25.BackColor = Color.Transparent;
             button_jeton_25.BackgroundImage = (Image)resources.GetObject("button_jeton_25.BackgroundImage");
             button_jeton_25.BackgroundImageLayout = ImageLayout.Zoom;
+            button_jeton_25.FlatStyle = FlatStyle.Popup;
             button_jeton_25.Location = new Point(39, 296);
             button_jeton_25.Name = "button_jeton_25";
             button_jeton_25.Size = new Size(79, 69);
             button_jeton_25.TabIndex = 26;
-            button_jeton_25.UseVisualStyleBackColor = true;
+            button_jeton_25.UseVisualStyleBackColor = false;
             button_jeton_25.Click += button_jeton_25_Click;
             // 
             // soldes
