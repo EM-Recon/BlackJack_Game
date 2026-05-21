@@ -299,6 +299,7 @@
             button_jeton_1.BackColor = Color.Transparent;
             button_jeton_1.BackgroundImage = (Image)resources.GetObject("button_jeton_1.BackgroundImage");
             button_jeton_1.BackgroundImageLayout = ImageLayout.Stretch;
+            button_jeton_1.FlatStyle = FlatStyle.Popup;
             button_jeton_1.ForeColor = SystemColors.InfoText;
             button_jeton_1.Image = (Image)resources.GetObject("button_jeton_1.Image");
             button_jeton_1.Location = new Point(39, 488);
@@ -313,7 +314,9 @@
             button_jeton_5.BackColor = Color.Transparent;
             button_jeton_5.BackgroundImage = (Image)resources.GetObject("button_jeton_5.BackgroundImage");
             button_jeton_5.BackgroundImageLayout = ImageLayout.Zoom;
-            button_jeton_5.Location = new Point(39, 422);
+            button_jeton_5.FlatStyle = FlatStyle.Popup;
+            button_jeton_5.ForeColor = SystemColors.InactiveCaptionText;
+            button_jeton_5.Location = new Point(39, 428);
             button_jeton_5.Name = "button_jeton_5";
             button_jeton_5.Size = new Size(79, 69);
             button_jeton_5.TabIndex = 24;
@@ -322,24 +325,28 @@
             // 
             // button_jeton_10
             // 
+            button_jeton_10.BackColor = Color.Transparent;
             button_jeton_10.BackgroundImage = (Image)resources.GetObject("button_jeton_10.BackgroundImage");
             button_jeton_10.BackgroundImageLayout = ImageLayout.Zoom;
+            button_jeton_10.FlatStyle = FlatStyle.Popup;
             button_jeton_10.Location = new Point(39, 360);
             button_jeton_10.Name = "button_jeton_10";
             button_jeton_10.Size = new Size(79, 69);
             button_jeton_10.TabIndex = 25;
-            button_jeton_10.UseVisualStyleBackColor = true;
+            button_jeton_10.UseVisualStyleBackColor = false;
             button_jeton_10.Click += button_jeton_10_Click;
             // 
             // button_jeton_25
             // 
+            button_jeton_25.BackColor = Color.Transparent;
             button_jeton_25.BackgroundImage = (Image)resources.GetObject("button_jeton_25.BackgroundImage");
             button_jeton_25.BackgroundImageLayout = ImageLayout.Zoom;
+            button_jeton_25.FlatStyle = FlatStyle.Popup;
             button_jeton_25.Location = new Point(39, 296);
             button_jeton_25.Name = "button_jeton_25";
             button_jeton_25.Size = new Size(79, 69);
             button_jeton_25.TabIndex = 26;
-            button_jeton_25.UseVisualStyleBackColor = true;
+            button_jeton_25.UseVisualStyleBackColor = false;
             button_jeton_25.Click += button_jeton_25_Click;
             // 
             // soldes
@@ -516,7 +523,7 @@
             // SPLITcarte4
             // 
             SPLITcarte4.Carte = null;
-            SPLITcarte4.Location = new Point(285, 488);
+            SPLITcarte4.Location = new Point(287, 484);
             SPLITcarte4.Name = "SPLITcarte4";
             SPLITcarte4.Size = new Size(79, 123);
             SPLITcarte4.TabIndex = 46;
@@ -534,7 +541,7 @@
             // SPLITcarte5
             // 
             SPLITcarte5.Carte = null;
-            SPLITcarte5.Location = new Point(676, 399);
+            SPLITcarte5.Location = new Point(640, 399);
             SPLITcarte5.Name = "SPLITcarte5";
             SPLITcarte5.Size = new Size(79, 123);
             SPLITcarte5.TabIndex = 48;
@@ -543,7 +550,7 @@
             // SPLITcarte6
             // 
             SPLITcarte6.Carte = null;
-            SPLITcarte6.Location = new Point(703, 434);
+            SPLITcarte6.Location = new Point(676, 419);
             SPLITcarte6.Name = "SPLITcarte6";
             SPLITcarte6.Size = new Size(79, 123);
             SPLITcarte6.TabIndex = 49;
@@ -552,7 +559,7 @@
             // SPLITcarte2
             // 
             SPLITcarte2.Carte = null;
-            SPLITcarte2.Location = new Point(345, 434);
+            SPLITcarte2.Location = new Point(346, 419);
             SPLITcarte2.Name = "SPLITcarte2";
             SPLITcarte2.Size = new Size(79, 123);
             SPLITcarte2.TabIndex = 50;
@@ -561,7 +568,7 @@
             // SPLITcarte3
             // 
             SPLITcarte3.Carte = null;
-            SPLITcarte3.Location = new Point(311, 459);
+            SPLITcarte3.Location = new Point(317, 452);
             SPLITcarte3.Name = "SPLITcarte3";
             SPLITcarte3.Size = new Size(79, 123);
             SPLITcarte3.TabIndex = 51;
@@ -579,7 +586,7 @@
             // SPLITcarte7
             // 
             SPLITcarte7.Carte = null;
-            SPLITcarte7.Location = new Point(741, 459);
+            SPLITcarte7.Location = new Point(703, 452);
             SPLITcarte7.Name = "SPLITcarte7";
             SPLITcarte7.Size = new Size(79, 123);
             SPLITcarte7.TabIndex = 53;
@@ -588,7 +595,7 @@
             // SPLITcarte8
             // 
             SPLITcarte8.Carte = null;
-            SPLITcarte8.Location = new Point(777, 488);
+            SPLITcarte8.Location = new Point(737, 484);
             SPLITcarte8.Name = "SPLITcarte8";
             SPLITcarte8.Size = new Size(79, 123);
             SPLITcarte8.TabIndex = 55;
@@ -713,13 +720,10 @@
         private BlackJackControl.CarteControl SPLITcarte6;
         private BlackJackControl.CarteControl SPLITcarte2;
         private BlackJackControl.CarteControl SPLITcarte3;
-
         private TextBox textBox1;
-   
-        private TextBox textBoxsplit;
+        private TextBox textboxsplit;
         private BlackJackControl.CarteControl SPLITcarte7;
         private BlackJackControl.CarteControl SPLITcarte8;
-        private TextBox textboxsplit;
     }
    
   }

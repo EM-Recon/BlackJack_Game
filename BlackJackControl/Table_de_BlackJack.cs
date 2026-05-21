@@ -311,7 +311,6 @@ namespace BlackJack
         private void button1_Click_2(object sender, EventArgs e)
         {
 
-
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -620,9 +619,6 @@ namespace BlackJack
             if (!_userGuard)
                 return;
 
-            // On cache aussi le bouton Miser et les jetons
-            button_miser.Visible = false;
-            button_jeton_1.Visible = false;
             if (maMise > 0)
             {
                 ButtonHit.Visible = true;
@@ -714,17 +710,26 @@ namespace BlackJack
 
         private void ButtonDouble_Click(object sender, EventArgs e)
         {
+        
             if (!_userGuard)
+            return;
+            if (monArgent < maMise)
+            {
+                MessageBox.Show("Vous n'avez pas assez d'argent pour doubler votre mise !");
                 return;
+            }
+
             Mise.Text = (maMise * 2).ToString();
             monArgent = (monArgent - maMise);
             soldes.Text = monArgent.ToString();
+
             TirerCarte();
             textboxJoueur.Text = joueur1.Score.ToString();
-            TirerCarteCroupier(_etapeTirageCarteCroupier);
 
-
-            verifierDefaite();
+            while (croupier.Score < 17)
+            {
+                TirerCarteCroupier(_etapeTirageCarteCroupier);
+            }
 
             Cursor.Current = Cursors.Hand;
 
