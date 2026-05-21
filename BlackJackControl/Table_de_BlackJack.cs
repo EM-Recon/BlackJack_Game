@@ -21,6 +21,8 @@ namespace BlackJack
         Joueur joueur1 = new Joueur("Player1");
         Joueur croupier = new Joueur("Croupier");
 
+
+
         private PaquetDeCarte paquet;
         public TableDeBlackJack()
         {
